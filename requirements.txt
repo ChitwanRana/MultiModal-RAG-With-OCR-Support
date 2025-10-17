@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-core
+langchain-openai
+chromadb
+pymupdf
+sentence-transformers
+streamlit
+openai
+python-dotenv
+pytesseract
+Pillow
+pdf2image

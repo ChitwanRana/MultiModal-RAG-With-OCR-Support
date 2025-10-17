@@ -1,0 +1,203 @@
+2025-10-17 13:00:05,798 - INFO - ChromaManager initialized
+2025-10-17 13:10:29,840 - INFO - ChromaManager initialized
+2025-10-17 13:11:27,938 - INFO - ChromaManager initialized
+2025-10-17 13:11:58,997 - INFO - ChromaManager initialized
+2025-10-17 13:12:02,591 - INFO - ChromaManager initialized
+2025-10-17 13:12:03,757 - INFO - Creating Chroma collection for pdf1
+2025-10-17 13:12:03,759 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1
+2025-10-17 13:12:16,975 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 13:12:16,979 - INFO - Creating Chroma collection for pdf2
+2025-10-17 13:12:16,979 - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2
+2025-10-17 13:12:17,033 - ERROR - Error creating collection for pdf2: Expected Embeddings to be non-empty list or numpy array, got [] in upsert.
+2025-10-17 13:18:41,542 - INFO - ChromaManager initialized
+2025-10-17 13:18:41,628 - INFO - Creating Chroma collection for pdf1_test
+2025-10-17 13:18:41,628 - INFO - Creating Chroma database for pdf1_test at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1_test with 6 documents
+2025-10-17 13:18:41,628 - ERROR - Error creating collection for pdf1_test: Could not import chromadb python package. Please install it with `pip install chromadb`.
+2025-10-17 13:22:29,662 - INFO - ChromaManager initialized
+2025-10-17 13:22:29,733 - INFO - Creating Chroma collection for pdf1_test
+2025-10-17 13:22:29,733 - INFO - Creating Chroma database for pdf1_test at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1_test with 6 documents
+2025-10-17 13:22:33,546 - INFO - Successfully created and persisted collection for pdf1_test
+2025-10-17 13:23:02,736 - INFO - ChromaManager initialized
+2025-10-17 13:23:02,752 - INFO - Creating Chroma collection for pdf2_test
+2025-10-17 13:23:02,752 - WARNING - No documents provided for pdf2_test. Skipping collection creation.
+2025-10-17 13:24:57,031 - INFO - ChromaManager initialized
+2025-10-17 13:26:30,757 - INFO - ChromaManager initialized
+2025-10-17 13:27:14,289 - INFO - ChromaManager initialized
+2025-10-17 13:27:17,109 - INFO - ChromaManager initialized
+2025-10-17 13:27:17,983 - INFO - Creating Chroma collection for pdf1
+2025-10-17 13:27:17,985 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 6 documents
+2025-10-17 13:27:20,054 - INFO - ChromaManager initialized
+2025-10-17 13:27:21,234 - INFO - Creating Chroma collection for pdf1
+2025-10-17 13:27:21,234 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 6 documents
+2025-10-17 13:27:22,657 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 13:27:22,657 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 13:27:22,658 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 13:27:23,433 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 13:27:23,433 - INFO - Creating Chroma collection for pdf2
+2025-10-17 13:27:23,433 - WARNING - No documents provided for pdf2. Skipping collection creation.
+2025-10-17 13:27:24,164 - INFO - ChromaManager initialized
+2025-10-17 13:27:24,528 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 13:27:24,528 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 13:27:24,528 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 13:27:24,955 - INFO - Creating Chroma collection for pdf1
+2025-10-17 13:27:24,956 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 6 documents
+2025-10-17 13:27:25,114 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 13:27:25,115 - INFO - Creating Chroma collection for pdf2
+2025-10-17 13:27:25,115 - WARNING - No documents provided for pdf2. Skipping collection creation.
+2025-10-17 13:27:25,759 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 13:27:25,759 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 13:27:25,759 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 13:27:26,375 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 13:27:26,382 - INFO - Creating Chroma collection for pdf2
+2025-10-17 13:27:26,383 - WARNING - No documents provided for pdf2. Skipping collection creation.
+2025-10-17 13:27:47,900 - INFO - ChromaManager initialized
+2025-10-17 13:27:48,011 - INFO - ChromaManager initialized
+2025-10-17 17:42:28,485 - INFO - ChromaManager initialized
+2025-10-17 17:44:54,303 - INFO - ChromaManager initialized
+2025-10-17 17:44:58,392 - INFO - ChromaManager initialized
+2025-10-17 17:45:00,671 - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:45:00,673 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 27 documents
+2025-10-17 17:45:09,515 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:45:09,517 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:45:09,519 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:45:12,822 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:45:12,841 - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:45:12,845 - WARNING - No documents provided for pdf2. Skipping collection creation.
+2025-10-17 17:45:30,720 - INFO - ChromaManager initialized
+2025-10-17 17:45:30,870 - INFO - ChromaManager initialized
+2025-10-17 17:46:09,089 - INFO - ChromaManager initialized
+2025-10-17 17:46:09,191 - INFO - ChromaManager initialized
+2025-10-17 17:46:10,396 - INFO - ChromaManager initialized
+2025-10-17 17:47:01,972 - INFO - ChromaManager initialized
+2025-10-17 17:47:05,872 - INFO - ChromaManager initialized
+2025-10-17 17:47:07,272 - INFO - ChromaManager initialized
+2025-10-17 17:47:09,877 - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:47:09,880 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 5 documents
+2025-10-17 17:47:14,280 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:47:14,280 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:47:14,280 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:47:14,984 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:47:15,083 - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:47:15,083 - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:47:17,262 - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:47:17,411 - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:47:17,419 - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:47:19,143 - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:47:53,630 - INFO - ChromaManager initialized
+2025-10-17 17:47:53,707 - INFO - ChromaManager initialized
+2025-10-17 17:48:29,306 - INFO - ChromaManager initialized
+2025-10-17 17:48:29,884 - INFO - ChromaManager initialized
+2025-10-17 17:48:47,369 - INFO - ChromaManager initialized
+2025-10-17 17:49:02,797 - INFO - ChromaManager initialized
+2025-10-17 17:49:04,386 - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:49:04,386 - WARNING - No documents provided for pdf1. Skipping collection creation.
+2025-10-17 17:49:04,446 - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:49:04,446 - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:49:08,698 - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:49:08,745 - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:49:08,746 - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:49:10,426 - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:49:25,498 - INFO - ChromaManager initialized
+2025-10-17 17:49:44,692 - INFO - ChromaManager initialized
+2025-10-17 17:49:44,829 - INFO - ChromaManager initialized
+2025-10-17 17:50:19,509 - INFO - ChromaManager initialized
+2025-10-17 17:50:21,644 - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:50:21,644 - WARNING - No documents provided for pdf1. Skipping collection creation.
+2025-10-17 17:50:21,755 - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:50:21,758 - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:50:27,296 - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:50:27,337 - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:50:27,338 - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:50:29,208 - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:51:28,231 - INFO - ChromaManager initialized
+2025-10-17 17:51:28,333 - INFO - ChromaManager initialized
+2025-10-17 17:51:51,586 - INFO - ChromaManager initialized
+2025-10-17 17:51:56,957 - INFO - ChromaManager initialized
+2025-10-17 17:51:58,662 - INFO - ChromaManager initialized
+2025-10-17 17:52:01,999 - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:52:01,999 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 2 documents
+2025-10-17 17:52:02,286 - INFO - ChromaManager initialized
+2025-10-17 17:52:05,281 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:52:05,281 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:52:05,281 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:52:05,296 - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:52:05,298 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 2 documents
+2025-10-17 17:52:06,298 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:52:06,403 - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:52:06,411 - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:52:07,422 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:52:07,426 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:52:07,426 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:52:08,585 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:52:08,706 - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:52:08,708 - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:52:10,841 - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:52:10,947 - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:52:10,947 - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:52:11,312 - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:52:11,424 - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:52:11,426 - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:52:13,089 - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:52:13,545 - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:52:20,086 - INFO - ChromaManager initialized
+2025-10-17 17:52:41,369 - INFO - ChromaManager initialized
+2025-10-17 17:52:56,876 - INFO - ChromaManager initialized
+2025-10-17 17:52:59,598 - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:52:59,598 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 2 documents
+2025-10-17 17:53:04,417 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:53:04,417 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:53:04,417 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:53:05,363 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:53:05,472 - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:53:05,477 - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:53:09,758 - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:53:09,892 - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:53:09,892 - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:53:12,448 - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:53:14,624 - INFO - ChromaManager initialized
+2025-10-17 17:53:19,991 - INFO - ChromaManager initialized
+2025-10-17 17:53:22,429 - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:53:22,431 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 79 documents
+2025-10-17 17:53:23,296 - INFO - ChromaManager initialized
+2025-10-17 17:53:25,867 - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:53:25,871 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 79 documents
+2025-10-17 17:53:33,886 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:53:33,886 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:53:33,886 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:53:34,476 - INFO - ChromaManager initialized
+2025-10-17 17:53:38,724 - INFO - ChromaManager initialized
+2025-10-17 17:53:39,441 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:53:39,743 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:53:39,743 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:53:39,755 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:53:39,868 - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:53:39,871 - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:53:42,482 - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:53:42,601 - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:53:42,602 - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:53:45,876 - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:53:47,965 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:53:48,097 - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:53:48,099 - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:53:50,853 - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:53:50,966 - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:53:50,966 - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:53:52,768 - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 22:10:21,083 - INFO - ChromaManager initialized
+2025-10-17 22:10:47,525 - INFO - ChromaManager initialized
+2025-10-17 22:10:49,640 - INFO - ChromaManager initialized
+2025-10-17 22:11:11,666 - INFO - Creating Chroma collection for pdf1
+2025-10-17 22:11:11,675 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 1 documents
+2025-10-17 22:11:14,546 - INFO - ChromaManager initialized
+2025-10-17 22:11:17,562 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 22:11:17,562 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 22:11:17,562 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 22:11:19,991 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 22:11:25,305 - INFO - Creating Chroma collection for pdf1
+2025-10-17 22:11:25,305 - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 1 documents
+2025-10-17 22:11:28,130 - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 22:11:28,130 - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 22:11:28,130 - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 22:11:28,685 - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 22:11:48,658 - INFO - ChromaManager initialized
+2025-10-17 22:11:48,703 - INFO - ChromaManager initialized

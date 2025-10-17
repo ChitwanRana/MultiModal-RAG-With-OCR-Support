@@ -1,0 +1,375 @@
+2025-10-17 12:48:06,812 - INFO - PDFProcessor initialized
+2025-10-17 12:59:42,771 - INFO - PDFProcessor initialized
+2025-10-17 13:11:26,378 - INFO - PDFProcessor initialized
+2025-10-17 13:11:58,995 - INFO - PDFProcessor initialized
+2025-10-17 13:12:02,589 - INFO - PDFProcessor initialized
+2025-10-17 13:12:03,609 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:12:03,609 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:12:03,754 - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:12:03,755 - INFO - Text split into 6 chunks
+2025-10-17 13:12:03,756 - INFO - Created 6 documents for pdf1
+2025-10-17 13:12:03,757 - INFO - Successfully processed pdf1 into 6 documents
+2025-10-17 13:12:16,976 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:12:16,976 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:12:16,978 - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:12:16,978 - INFO - Text split into 0 chunks
+2025-10-17 13:12:16,979 - INFO - Created 0 documents for pdf2
+2025-10-17 13:12:16,979 - INFO - Successfully processed pdf2 into 0 documents
+2025-10-17 13:18:40,599 - INFO - PDFProcessor initialized
+2025-10-17 13:18:41,542 - INFO - Processing PDF pdf1_test from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:18:41,542 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:18:41,625 - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:18:41,628 - INFO - Text split into 6 chunks
+2025-10-17 13:18:41,628 - INFO - Created 6 documents for pdf1_test
+2025-10-17 13:18:41,628 - INFO - Successfully processed pdf1_test into 6 documents
+2025-10-17 13:22:28,664 - INFO - PDFProcessor initialized
+2025-10-17 13:22:29,662 - INFO - Processing PDF pdf1_test from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:22:29,662 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:22:29,733 - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:22:29,733 - INFO - Text split into 6 chunks
+2025-10-17 13:22:29,733 - INFO - Created 6 documents for pdf1_test
+2025-10-17 13:22:29,733 - INFO - Successfully processed pdf1_test into 6 documents
+2025-10-17 13:23:01,970 - INFO - PDFProcessor initialized
+2025-10-17 13:23:02,736 - INFO - Processing PDF pdf2_test from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:23:02,736 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:23:02,736 - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:23:02,751 - INFO - Text split into 0 chunks
+2025-10-17 13:23:02,751 - INFO - Created 0 documents for pdf2_test
+2025-10-17 13:23:02,751 - INFO - Successfully processed pdf2_test into 0 documents
+2025-10-17 13:24:56,025 - INFO - PDFProcessor initialized
+2025-10-17 13:26:28,878 - INFO - PDFProcessor initialized
+2025-10-17 13:27:14,288 - INFO - PDFProcessor initialized
+2025-10-17 13:27:17,108 - INFO - PDFProcessor initialized
+2025-10-17 13:27:17,850 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:17,850 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:17,982 - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:17,983 - INFO - Text split into 6 chunks
+2025-10-17 13:27:17,983 - INFO - Created 6 documents for pdf1
+2025-10-17 13:27:17,983 - INFO - Successfully processed pdf1 into 6 documents
+2025-10-17 13:27:20,053 - INFO - PDFProcessor initialized
+2025-10-17 13:27:21,150 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:21,150 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:21,234 - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:21,234 - INFO - Text split into 6 chunks
+2025-10-17 13:27:21,234 - INFO - Created 6 documents for pdf1
+2025-10-17 13:27:21,234 - INFO - Successfully processed pdf1 into 6 documents
+2025-10-17 13:27:23,433 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:23,433 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:23,433 - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:23,433 - INFO - Text split into 0 chunks
+2025-10-17 13:27:23,433 - INFO - Created 0 documents for pdf2
+2025-10-17 13:27:23,433 - INFO - Successfully processed pdf2 into 0 documents
+2025-10-17 13:27:24,163 - INFO - PDFProcessor initialized
+2025-10-17 13:27:24,886 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:24,886 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:24,953 - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:24,954 - INFO - Text split into 6 chunks
+2025-10-17 13:27:24,955 - INFO - Created 6 documents for pdf1
+2025-10-17 13:27:24,955 - INFO - Successfully processed pdf1 into 6 documents
+2025-10-17 13:27:25,115 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:25,115 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:25,115 - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:25,115 - INFO - Text split into 0 chunks
+2025-10-17 13:27:25,115 - INFO - Created 0 documents for pdf2
+2025-10-17 13:27:25,115 - INFO - Successfully processed pdf2 into 0 documents
+2025-10-17 13:27:26,375 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:26,378 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:26,380 - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:26,381 - INFO - Text split into 0 chunks
+2025-10-17 13:27:26,382 - INFO - Created 0 documents for pdf2
+2025-10-17 13:27:26,382 - INFO - Successfully processed pdf2 into 0 documents
+2025-10-17 13:27:47,899 - INFO - PDFProcessor initialized
+2025-10-17 13:27:48,009 - INFO - PDFProcessor initialized
+2025-10-17 17:42:25,551 - INFO - PDFProcessor initialized
+2025-10-17 17:44:54,301 - INFO - PDFProcessor initialized
+2025-10-17 17:44:58,390 - INFO - PDFProcessor initialized
+2025-10-17 17:45:00,431 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:00,431 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:00,666 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:00,669 - INFO - Text split into 27 chunks
+2025-10-17 17:45:00,671 - INFO - Created 27 documents for pdf1
+2025-10-17 17:45:00,671 - INFO - Successfully processed pdf1 into 27 documents
+2025-10-17 17:45:12,822 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:45:12,822 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:45:12,836 - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:45:12,838 - INFO - Text split into 0 chunks
+2025-10-17 17:45:12,841 - INFO - Created 0 documents for pdf2
+2025-10-17 17:45:12,841 - INFO - Successfully processed pdf2 into 0 documents
+2025-10-17 17:45:30,716 - INFO - PDFProcessor initialized
+2025-10-17 17:45:30,870 - INFO - PDFProcessor initialized
+2025-10-17 17:46:09,087 - INFO - PDFProcessor initialized
+2025-10-17 17:46:09,191 - INFO - PDFProcessor initialized
+2025-10-17 17:46:10,396 - INFO - PDFProcessor initialized
+2025-10-17 17:47:01,972 - INFO - PDFProcessor initialized
+2025-10-17 17:47:05,869 - INFO - PDFProcessor initialized
+2025-10-17 17:47:07,268 - INFO - PDFProcessor initialized
+2025-10-17 17:47:09,748 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:09,749 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:09,873 - INFO - Successfully extracted text from 2 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:09,876 - INFO - Text split into 5 chunks
+2025-10-17 17:47:09,877 - INFO - Created 5 documents for pdf1
+2025-10-17 17:47:09,877 - INFO - Successfully processed pdf1 into 5 documents
+2025-10-17 17:47:14,995 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:14,995 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:15,074 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:15,079 - INFO - Text split into 27 chunks
+2025-10-17 17:47:15,079 - INFO - Created 27 documents for pdf2
+2025-10-17 17:47:15,079 - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:47:17,262 - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:47:17,262 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:47:17,407 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:47:17,411 - INFO - Text split into 27 chunks
+2025-10-17 17:47:17,411 - INFO - Created 27 documents for pdf3
+2025-10-17 17:47:17,411 - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:47:53,624 - INFO - PDFProcessor initialized
+2025-10-17 17:47:53,707 - INFO - PDFProcessor initialized
+2025-10-17 17:48:29,306 - INFO - PDFProcessor initialized
+2025-10-17 17:48:29,879 - INFO - PDFProcessor initialized
+2025-10-17 17:48:47,369 - INFO - PDFProcessor initialized
+2025-10-17 17:49:02,793 - INFO - PDFProcessor initialized
+2025-10-17 17:49:04,357 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:04,357 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:04,382 - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:04,382 - INFO - Text split into 0 chunks
+2025-10-17 17:49:04,382 - INFO - Created 0 documents for pdf1
+2025-10-17 17:49:04,386 - INFO - Successfully processed pdf1 into 0 documents
+2025-10-17 17:49:04,387 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:49:04,387 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:49:04,435 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:49:04,443 - INFO - Text split into 27 chunks
+2025-10-17 17:49:04,445 - INFO - Created 27 documents for pdf2
+2025-10-17 17:49:04,446 - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:49:08,703 - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:49:08,703 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:49:08,740 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:49:08,743 - INFO - Text split into 27 chunks
+2025-10-17 17:49:08,743 - INFO - Created 27 documents for pdf3
+2025-10-17 17:49:08,743 - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:49:25,493 - INFO - PDFProcessor initialized
+2025-10-17 17:49:44,689 - INFO - PDFProcessor initialized
+2025-10-17 17:49:44,822 - INFO - PDFProcessor initialized
+2025-10-17 17:50:19,509 - INFO - PDFProcessor initialized
+2025-10-17 17:50:21,590 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:50:21,590 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:50:21,640 - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:50:21,643 - INFO - Text split into 0 chunks
+2025-10-17 17:50:21,644 - INFO - Created 0 documents for pdf1
+2025-10-17 17:50:21,644 - INFO - Successfully processed pdf1 into 0 documents
+2025-10-17 17:50:21,650 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:50:21,651 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:50:21,750 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:50:21,755 - INFO - Text split into 27 chunks
+2025-10-17 17:50:21,755 - INFO - Created 27 documents for pdf2
+2025-10-17 17:50:21,755 - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:50:27,296 - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:50:27,299 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:50:27,332 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:50:27,334 - INFO - Text split into 27 chunks
+2025-10-17 17:50:27,334 - INFO - Created 27 documents for pdf3
+2025-10-17 17:50:27,336 - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:51:28,229 - INFO - PDFProcessor initialized
+2025-10-17 17:51:28,328 - INFO - PDFProcessor initialized
+2025-10-17 17:51:51,583 - INFO - PDFProcessor initialized
+2025-10-17 17:51:56,957 - INFO - PDFProcessor initialized
+2025-10-17 17:51:58,662 - INFO - PDFProcessor initialized
+2025-10-17 17:52:01,075 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:01,075 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:01,999 - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:01,999 - INFO - Text split into 2 chunks
+2025-10-17 17:52:01,999 - INFO - Created 2 documents for pdf1
+2025-10-17 17:52:01,999 - INFO - Successfully processed pdf1 into 2 documents
+2025-10-17 17:52:02,282 - INFO - PDFProcessor initialized
+2025-10-17 17:52:04,414 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:04,417 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:05,281 - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:05,281 - INFO - Text split into 2 chunks
+2025-10-17 17:52:05,281 - INFO - Created 2 documents for pdf1
+2025-10-17 17:52:05,281 - INFO - Successfully processed pdf1 into 2 documents
+2025-10-17 17:52:06,308 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:06,309 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:06,397 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:06,403 - INFO - Text split into 27 chunks
+2025-10-17 17:52:06,403 - INFO - Created 27 documents for pdf2
+2025-10-17 17:52:06,403 - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:52:08,593 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:08,597 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:08,697 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:08,701 - INFO - Text split into 27 chunks
+2025-10-17 17:52:08,704 - INFO - Created 27 documents for pdf2
+2025-10-17 17:52:08,706 - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:52:10,846 - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:10,846 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:10,937 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:10,937 - INFO - Text split into 27 chunks
+2025-10-17 17:52:10,937 - INFO - Created 27 documents for pdf3
+2025-10-17 17:52:10,945 - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:52:11,315 - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:11,315 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:11,412 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:11,418 - INFO - Text split into 27 chunks
+2025-10-17 17:52:11,418 - INFO - Created 27 documents for pdf3
+2025-10-17 17:52:11,418 - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:52:20,086 - INFO - PDFProcessor initialized
+2025-10-17 17:52:41,369 - INFO - PDFProcessor initialized
+2025-10-17 17:52:56,872 - INFO - PDFProcessor initialized
+2025-10-17 17:52:58,762 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:58,765 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:59,598 - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:59,598 - INFO - Text split into 2 chunks
+2025-10-17 17:52:59,598 - INFO - Created 2 documents for pdf1
+2025-10-17 17:52:59,598 - INFO - Successfully processed pdf1 into 2 documents
+2025-10-17 17:53:05,373 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:05,378 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:05,462 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:05,469 - INFO - Text split into 27 chunks
+2025-10-17 17:53:05,472 - INFO - Created 27 documents for pdf2
+2025-10-17 17:53:05,472 - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:53:09,782 - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:09,782 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:09,883 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:09,883 - INFO - Text split into 27 chunks
+2025-10-17 17:53:09,883 - INFO - Created 27 documents for pdf3
+2025-10-17 17:53:09,883 - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:53:14,622 - INFO - PDFProcessor initialized
+2025-10-17 17:53:19,986 - INFO - PDFProcessor initialized
+2025-10-17 17:53:22,106 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:22,110 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:22,420 - INFO - Successfully extracted text from 26 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:22,424 - INFO - Text split into 79 chunks
+2025-10-17 17:53:22,424 - INFO - Created 79 documents for pdf1
+2025-10-17 17:53:22,424 - INFO - Successfully processed pdf1 into 79 documents
+2025-10-17 17:53:23,293 - INFO - PDFProcessor initialized
+2025-10-17 17:53:25,544 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:25,544 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:25,854 - INFO - Successfully extracted text from 26 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:25,859 - INFO - Text split into 79 chunks
+2025-10-17 17:53:25,859 - INFO - Created 79 documents for pdf1
+2025-10-17 17:53:25,867 - INFO - Successfully processed pdf1 into 79 documents
+2025-10-17 17:53:34,463 - INFO - PDFProcessor initialized
+2025-10-17 17:53:38,724 - INFO - PDFProcessor initialized
+2025-10-17 17:53:39,755 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:39,755 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:39,855 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:39,861 - INFO - Text split into 27 chunks
+2025-10-17 17:53:39,861 - INFO - Created 27 documents for pdf2
+2025-10-17 17:53:39,865 - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:53:42,486 - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:42,489 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:42,591 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:42,592 - INFO - Text split into 27 chunks
+2025-10-17 17:53:42,597 - INFO - Created 27 documents for pdf3
+2025-10-17 17:53:42,599 - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:53:47,976 - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:47,984 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:48,087 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:48,087 - INFO - Text split into 27 chunks
+2025-10-17 17:53:48,087 - INFO - Created 27 documents for pdf2
+2025-10-17 17:53:48,094 - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:53:50,865 - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:50,866 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:50,964 - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:50,966 - INFO - Text split into 27 chunks
+2025-10-17 17:53:50,966 - INFO - Created 27 documents for pdf3
+2025-10-17 17:53:50,966 - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 22:06:47,718 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:06:47,873 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:07:26,839 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:07:26,902 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:07:26,902 - INFO - Extracting text from PDF with OCR fallback: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:26,902 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:27,105 - INFO - Successfully extracted text from 26 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:27,116 - INFO - Standard text extraction successful
+2025-10-17 22:07:52,230 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:07:52,271 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:07:52,273 - INFO - Processing PDF test_pdf_ocr from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:52,273 - INFO - Extracting text from PDF with OCR fallback: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:52,275 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:52,364 - INFO - Successfully extracted text from 26 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:52,364 - INFO - Standard text extraction successful
+2025-10-17 22:07:52,381 - INFO - Text split into 79 chunks
+2025-10-17 22:07:52,381 - INFO - Created 79 documents for test_pdf_ocr
+2025-10-17 22:07:52,385 - INFO - Successfully processed test_pdf_ocr into 79 documents
+2025-10-17 22:08:36,471 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:08:36,535 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:08:36,540 - INFO - Starting text extraction from PDF: data\pdf1.pdf
+2025-10-17 22:08:36,734 - INFO - Successfully extracted text from 26 pages in data\pdf1.pdf
+2025-10-17 22:08:36,751 - INFO - Extracting text from PDF with OCR fallback: data\pdf1.pdf
+2025-10-17 22:08:36,751 - INFO - Starting text extraction from PDF: data\pdf1.pdf
+2025-10-17 22:08:36,923 - INFO - Successfully extracted text from 26 pages in data\pdf1.pdf
+2025-10-17 22:08:36,933 - INFO - Standard text extraction successful
+2025-10-17 22:08:36,933 - INFO - Processing PDF test_pdf1.pdf from data\pdf1.pdf
+2025-10-17 22:08:36,933 - INFO - Extracting text from PDF with OCR fallback: data\pdf1.pdf
+2025-10-17 22:08:36,933 - INFO - Starting text extraction from PDF: data\pdf1.pdf
+2025-10-17 22:08:37,075 - INFO - Successfully extracted text from 26 pages in data\pdf1.pdf
+2025-10-17 22:08:37,081 - INFO - Standard text extraction successful
+2025-10-17 22:08:37,086 - INFO - Text split into 79 chunks
+2025-10-17 22:08:37,089 - INFO - Created 79 documents for test_pdf1.pdf
+2025-10-17 22:08:37,090 - INFO - Successfully processed test_pdf1.pdf into 79 documents
+2025-10-17 22:08:37,090 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:08:37,129 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:08:37,129 - INFO - Starting text extraction from PDF: data\pdf2.pdf
+2025-10-17 22:08:37,172 - INFO - Successfully extracted text from 7 pages in data\pdf2.pdf
+2025-10-17 22:08:37,178 - INFO - Extracting text from PDF with OCR fallback: data\pdf2.pdf
+2025-10-17 22:08:37,180 - INFO - Starting text extraction from PDF: data\pdf2.pdf
+2025-10-17 22:08:37,218 - INFO - Successfully extracted text from 7 pages in data\pdf2.pdf
+2025-10-17 22:08:37,218 - INFO - Standard text extraction successful
+2025-10-17 22:08:37,218 - INFO - Processing PDF test_pdf2.pdf from data\pdf2.pdf
+2025-10-17 22:08:37,218 - INFO - Extracting text from PDF with OCR fallback: data\pdf2.pdf
+2025-10-17 22:08:37,218 - INFO - Starting text extraction from PDF: data\pdf2.pdf
+2025-10-17 22:08:37,273 - INFO - Successfully extracted text from 7 pages in data\pdf2.pdf
+2025-10-17 22:08:37,273 - INFO - Standard text extraction successful
+2025-10-17 22:08:37,273 - INFO - Text split into 27 chunks
+2025-10-17 22:08:37,273 - INFO - Created 27 documents for test_pdf2.pdf
+2025-10-17 22:08:37,273 - INFO - Successfully processed test_pdf2.pdf into 27 documents
+2025-10-17 22:08:37,281 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:08:37,318 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:08:37,318 - INFO - Starting text extraction from PDF: data\pdf3.pdf
+2025-10-17 22:08:37,349 - INFO - Successfully extracted text from 7 pages in data\pdf3.pdf
+2025-10-17 22:08:37,349 - INFO - Extracting text from PDF with OCR fallback: data\pdf3.pdf
+2025-10-17 22:08:37,349 - INFO - Starting text extraction from PDF: data\pdf3.pdf
+2025-10-17 22:08:37,388 - INFO - Successfully extracted text from 7 pages in data\pdf3.pdf
+2025-10-17 22:08:37,391 - INFO - Standard text extraction successful
+2025-10-17 22:08:37,391 - INFO - Processing PDF test_pdf3.pdf from data\pdf3.pdf
+2025-10-17 22:08:37,392 - INFO - Extracting text from PDF with OCR fallback: data\pdf3.pdf
+2025-10-17 22:08:37,393 - INFO - Starting text extraction from PDF: data\pdf3.pdf
+2025-10-17 22:08:37,422 - INFO - Successfully extracted text from 7 pages in data\pdf3.pdf
+2025-10-17 22:08:37,422 - INFO - Standard text extraction successful
+2025-10-17 22:08:37,431 - INFO - Text split into 27 chunks
+2025-10-17 22:08:37,431 - INFO - Created 27 documents for test_pdf3.pdf
+2025-10-17 22:08:37,431 - INFO - Successfully processed test_pdf3.pdf into 27 documents
+2025-10-17 22:10:19,386 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:10:19,436 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:10:47,454 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:10:47,525 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:10:49,576 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:10:49,640 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:10:51,912 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:51,912 - INFO - Extracting text from PDF with OCR fallback: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:51,912 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:52,087 - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:52,087 - INFO - Standard text extraction insufficient, falling back to OCR
+2025-10-17 22:10:52,096 - INFO - Starting OCR text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:52,096 - INFO - Converting PDF pages to images...
+2025-10-17 22:11:11,571 - INFO - Successfully extracted text using OCR from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:11,647 - INFO - OCR text extraction successful
+2025-10-17 22:11:11,665 - INFO - Text split into 1 chunks
+2025-10-17 22:11:11,666 - INFO - Created 1 documents for pdf1
+2025-10-17 22:11:11,666 - INFO - Successfully processed pdf1 into 1 documents
+2025-10-17 22:11:14,397 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:11:14,498 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:11:17,129 - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,129 - INFO - Extracting text from PDF with OCR fallback: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,130 - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,178 - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,178 - INFO - Standard text extraction insufficient, falling back to OCR
+2025-10-17 22:11:17,178 - INFO - Starting OCR text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,178 - INFO - Converting PDF pages to images...
+2025-10-17 22:11:25,291 - INFO - Successfully extracted text using OCR from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:25,303 - INFO - OCR text extraction successful
+2025-10-17 22:11:25,303 - INFO - Text split into 1 chunks
+2025-10-17 22:11:25,305 - INFO - Created 1 documents for pdf1
+2025-10-17 22:11:25,305 - INFO - Successfully processed pdf1 into 1 documents
+2025-10-17 22:11:48,588 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:11:48,647 - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:11:48,658 - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:11:48,703 - INFO - Tesseract OCR engine detected and ready

@@ -1,0 +1,156 @@
+2025-10-17 12:55:49,508 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 12:56:28,106 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:00:07,046 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:11:28,687 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:11:59,844 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:12:03,592 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:24:57,497 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:26:31,632 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:15,222 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:17,836 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:21,150 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:24,864 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:49,073 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:49,240 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:49,263 - INFO - Processing query: what is docker
+
+2025-10-17 13:27:49,266 - INFO - Retrieving context for query: what is docker
+...
+2025-10-17 13:27:49,266 - INFO - PDFs mentioned in query: []
+2025-10-17 13:27:49,266 - INFO - No specific PDFs mentioned, searching all: ['pdf1']
+2025-10-17 13:27:49,266 - INFO - Retrieving context from pdf1
+2025-10-17 13:27:51,262 - INFO - Retrieved 3 documents from pdf1
+2025-10-17 13:27:51,262 - INFO - Total context length: 3006 characters
+2025-10-17 13:27:51,262 - INFO - Sending query to LLM
+2025-10-17 13:27:57,263 - INFO - Successfully received response from LLM
+2025-10-17 17:42:29,483 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:44:56,561 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:45:00,405 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:45:33,800 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:45:34,059 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:45:34,107 - INFO - Processing query: summarize this 
+
+2025-10-17 17:45:34,108 - INFO - Retrieving context for query: summarize this 
+...
+2025-10-17 17:45:34,108 - INFO - PDFs mentioned in query: []
+2025-10-17 17:45:34,108 - INFO - No specific PDFs mentioned, searching all: ['pdf1']
+2025-10-17 17:45:34,111 - INFO - Retrieving context from pdf1
+2025-10-17 17:45:36,563 - INFO - Retrieved 3 documents from pdf1
+2025-10-17 17:45:36,563 - INFO - Total context length: 2959 characters
+2025-10-17 17:45:36,563 - INFO - Sending query to LLM
+2025-10-17 17:45:44,444 - INFO - Successfully received response from LLM
+2025-10-17 17:46:12,421 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:46:12,707 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:46:13,466 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:46:13,490 - INFO - Processing query: what is thewater footprint level of beef 
+2025-10-17 17:46:13,492 - INFO - Retrieving context for query: what is thewater footprint level of beef ...
+2025-10-17 17:46:13,492 - INFO - PDFs mentioned in query: []
+2025-10-17 17:46:13,492 - INFO - No specific PDFs mentioned, searching all: ['pdf1']
+2025-10-17 17:46:13,494 - INFO - Retrieving context from pdf1
+2025-10-17 17:46:15,891 - INFO - Retrieved 3 documents from pdf1
+2025-10-17 17:46:15,891 - INFO - Total context length: 3008 characters
+2025-10-17 17:46:15,891 - INFO - Sending query to LLM
+2025-10-17 17:46:21,617 - INFO - Successfully received response from LLM
+2025-10-17 17:47:04,182 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:47:08,356 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:47:09,699 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:47:56,690 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:47:56,923 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:47:56,980 - INFO - Processing query: give me insights of both the pdfs 
+2025-10-17 17:47:56,981 - INFO - Retrieving context for query: give me insights of both the pdfs ...
+2025-10-17 17:47:56,982 - INFO - PDFs mentioned in query: []
+2025-10-17 17:47:56,982 - INFO - No specific PDFs mentioned, searching all: ['pdf1', 'pdf2', 'pdf3']
+2025-10-17 17:47:56,982 - INFO - Retrieving context from pdf1
+2025-10-17 17:48:02,596 - INFO - Retrieved 3 documents from pdf1
+2025-10-17 17:48:02,596 - INFO - Retrieving context from pdf2
+2025-10-17 17:48:03,187 - INFO - Retrieved 3 documents from pdf2
+2025-10-17 17:48:03,187 - INFO - Retrieving context from pdf3
+2025-10-17 17:48:03,645 - INFO - Retrieved 3 documents from pdf3
+2025-10-17 17:48:03,645 - INFO - Total context length: 7166 characters
+2025-10-17 17:48:03,645 - INFO - Sending query to LLM
+2025-10-17 17:48:13,036 - INFO - Successfully received response from LLM
+2025-10-17 17:48:31,335 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:48:31,549 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:48:49,580 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:49:04,333 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:49:26,682 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:49:47,877 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:49:48,163 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:49:48,185 - INFO - Processing query: what is the duration of internship 
+2025-10-17 17:49:48,185 - INFO - Retrieving context for query: what is the duration of internship ...
+2025-10-17 17:49:48,185 - INFO - PDFs mentioned in query: []
+2025-10-17 17:49:48,188 - INFO - No specific PDFs mentioned, searching all: ['pdf2', 'pdf3']
+2025-10-17 17:49:48,189 - INFO - Retrieving context from pdf2
+2025-10-17 17:49:51,561 - INFO - Retrieved 3 documents from pdf2
+2025-10-17 17:49:51,561 - INFO - Retrieving context from pdf3
+2025-10-17 17:49:52,377 - INFO - Retrieved 3 documents from pdf3
+2025-10-17 17:49:52,377 - INFO - Total context length: 6006 characters
+2025-10-17 17:49:52,379 - INFO - Sending query to LLM
+2025-10-17 17:50:00,038 - INFO - Successfully received response from LLM
+2025-10-17 17:50:21,565 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:51:31,500 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:51:31,769 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:51:31,819 - INFO - Processing query: summarize this pdf 
+2025-10-17 17:51:31,819 - INFO - Retrieving context for query: summarize this pdf ...
+2025-10-17 17:51:31,819 - INFO - PDFs mentioned in query: []
+2025-10-17 17:51:31,825 - INFO - No specific PDFs mentioned, searching all: ['pdf2', 'pdf3']
+2025-10-17 17:51:31,825 - INFO - Retrieving context from pdf2
+2025-10-17 17:51:33,614 - INFO - Retrieved 3 documents from pdf2
+2025-10-17 17:51:33,614 - INFO - Retrieving context from pdf3
+2025-10-17 17:51:34,033 - INFO - Retrieved 3 documents from pdf3
+2025-10-17 17:51:34,035 - INFO - Total context length: 6018 characters
+2025-10-17 17:51:34,036 - INFO - Sending query to LLM
+2025-10-17 17:51:42,337 - INFO - Successfully received response from LLM
+2025-10-17 17:51:53,704 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:51:59,461 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:52:01,041 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:52:04,379 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:52:22,082 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:52:22,118 - INFO - Processing query: summarize this pdf 
+2025-10-17 17:52:22,118 - INFO - Retrieving context for query: summarize this pdf ...
+2025-10-17 17:52:22,118 - INFO - PDFs mentioned in query: []
+2025-10-17 17:52:22,118 - INFO - No specific PDFs mentioned, searching all: ['pdf1', 'pdf2', 'pdf3']
+2025-10-17 17:52:22,118 - INFO - Retrieving context from pdf1
+2025-10-17 17:52:25,143 - INFO - Retrieved 3 documents from pdf1
+2025-10-17 17:52:25,143 - INFO - Retrieving context from pdf2
+2025-10-17 17:52:25,791 - INFO - Retrieved 3 documents from pdf2
+2025-10-17 17:52:25,791 - INFO - Retrieving context from pdf3
+2025-10-17 17:52:26,574 - INFO - Retrieved 3 documents from pdf3
+2025-10-17 17:52:26,574 - INFO - Total context length: 8002 characters
+2025-10-17 17:52:26,574 - INFO - Sending query to LLM
+2025-10-17 17:52:32,655 - INFO - Successfully received response from LLM
+2025-10-17 17:52:43,436 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:52:58,750 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:16,854 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:22,072 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:25,521 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:35,609 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:41,068 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:41,096 - INFO - Processing query: summarize this 
+2025-10-17 17:53:41,096 - INFO - Retrieving context for query: summarize this ...
+2025-10-17 17:53:41,098 - INFO - PDFs mentioned in query: []
+2025-10-17 17:53:41,098 - INFO - No specific PDFs mentioned, searching all: ['pdf1', 'pdf2', 'pdf3']
+2025-10-17 17:53:41,098 - INFO - Retrieving context from pdf1
+2025-10-17 17:53:46,687 - INFO - Retrieved 3 documents from pdf1
+2025-10-17 17:53:46,687 - INFO - Retrieving context from pdf2
+2025-10-17 17:53:47,976 - INFO - Retrieved 3 documents from pdf2
+2025-10-17 17:53:47,976 - INFO - Retrieving context from pdf3
+2025-10-17 17:53:48,581 - INFO - Retrieved 3 documents from pdf3
+2025-10-17 17:53:48,581 - INFO - Total context length: 8617 characters
+2025-10-17 17:53:48,581 - INFO - Sending query to LLM
+2025-10-17 17:53:58,526 - INFO - Successfully received response from LLM
+2025-10-17 22:10:21,868 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:10:50,043 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:10:51,857 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:11:17,073 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:11:51,781 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:11:52,054 - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:11:52,094 - INFO - Processing query: what is the duration  of internship 
+2025-10-17 22:11:52,096 - INFO - Retrieving context for query: what is the duration  of internship ...
+2025-10-17 22:11:52,096 - INFO - PDFs mentioned in query: []
+2025-10-17 22:11:52,096 - INFO - No specific PDFs mentioned, searching all: ['pdf1']
+2025-10-17 22:11:52,098 - INFO - Retrieving context from pdf1
+2025-10-17 22:11:54,102 - INFO - Retrieved 3 documents from pdf1
+2025-10-17 22:11:54,102 - INFO - Total context length: 1787 characters
+2025-10-17 22:11:54,102 - INFO - Sending query to LLM
+2025-10-17 22:11:57,038 - INFO - Successfully received response from LLM

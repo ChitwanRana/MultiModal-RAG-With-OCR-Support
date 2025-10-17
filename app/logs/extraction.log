@@ -1,0 +1,58 @@
+2025-10-17 12:15:34,997 - INFO - Initializing embedding model: all-MiniLM-L6-v2
+2025-10-17 12:16:07,765 - INFO - Use pytorch device_name: cpu
+2025-10-17 12:16:07,767 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 12:16:39,668 - INFO - Initializing embedding model: all-MiniLM-L6-v2
+2025-10-17 12:16:39,677 - INFO - Use pytorch device_name: cpu
+2025-10-17 12:16:39,679 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 12:16:46,361 - INFO - Received 2 uploaded files
+2025-10-17 12:16:46,366 - INFO - Saved uploaded file as data\pdf1.pdf
+2025-10-17 12:16:46,375 - INFO - Saved uploaded file as data\pdf2.pdf
+2025-10-17 12:16:49,408 - INFO - Initializing embedding model: all-MiniLM-L6-v2
+2025-10-17 12:16:49,416 - INFO - Use pytorch device_name: cpu
+2025-10-17 12:16:49,417 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 12:16:56,176 - INFO - Received 2 uploaded files
+2025-10-17 12:16:56,192 - INFO - Saved uploaded file as data\pdf1.pdf
+2025-10-17 12:16:56,199 - INFO - Saved uploaded file as data\pdf2.pdf
+2025-10-17 12:16:56,206 - INFO - Building knowledge base triggered by user
+2025-10-17 12:16:56,209 - INFO - Starting PDF loading process
+2025-10-17 12:16:56,211 - INFO - Found 2 PDF files in data: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 12:16:56,211 - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 12:16:56,211 - INFO - Starting text extraction from PDF: data\pdf1.pdf
+2025-10-17 12:16:56,666 - INFO - Successfully extracted text from 26 pages in data\pdf1.pdf
+2025-10-17 12:16:56,671 - INFO - Text extraction completed for pdf1
+2025-10-17 12:16:56,671 - INFO - Text split into 79 chunks for pdf1
+2025-10-17 12:16:56,681 - INFO - Creating Chroma database for pdf1 at chroma_db\pdf1
+2025-10-17 12:16:59,580 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 12:17:06,682 - INFO - Successfully created and persisted collection for pdf1
+2025-10-17 12:17:06,686 - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 12:17:06,686 - INFO - Starting text extraction from PDF: data\pdf2.pdf
+2025-10-17 12:17:06,712 - INFO - Successfully extracted text from 1 pages in data\pdf2.pdf
+2025-10-17 12:17:06,712 - INFO - Text extraction completed for pdf2
+2025-10-17 12:17:06,712 - INFO - Text split into 0 chunks for pdf2
+2025-10-17 12:17:06,712 - INFO - Creating Chroma database for pdf2 at chroma_db\pdf2
+2025-10-17 12:17:06,712 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 12:17:06,853 - ERROR - Error processing pdf2.pdf as pdf2: Expected Embeddings to be non-empty list or numpy array, got [] in upsert.
+2025-10-17 12:17:06,858 - INFO - PDF loading completed. Created 1 collections
+2025-10-17 12:17:06,858 - INFO - Knowledge base built successfully with 1 collections
+2025-10-17 12:17:51,399 - INFO - Initializing embedding model: all-MiniLM-L6-v2
+2025-10-17 12:17:51,407 - INFO - Use pytorch device_name: cpu
+2025-10-17 12:17:51,411 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 12:17:58,133 - INFO - Received 2 uploaded files
+2025-10-17 12:17:58,133 - INFO - Saved uploaded file as data\pdf1.pdf
+2025-10-17 12:17:58,140 - INFO - Saved uploaded file as data\pdf2.pdf
+2025-10-17 12:18:03,692 - INFO - Initializing embedding model: all-MiniLM-L6-v2
+2025-10-17 12:18:03,697 - INFO - Use pytorch device_name: cpu
+2025-10-17 12:18:03,699 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 12:18:09,295 - INFO - Received 2 uploaded files
+2025-10-17 12:18:09,295 - INFO - Saved uploaded file as data\pdf1.pdf
+2025-10-17 12:18:09,303 - INFO - Saved uploaded file as data\pdf2.pdf
+2025-10-17 12:18:09,307 - INFO - User submitted query: what are the levels of nlp 
+2025-10-17 12:18:09,307 - INFO - Processing query: what are the levels of nlp 
+2025-10-17 12:18:09,310 - INFO - PDFs mentioned in query: []
+2025-10-17 12:18:09,310 - INFO - No specific PDFs mentioned, searching all: ['pdf1']
+2025-10-17 12:18:09,311 - INFO - Retrieving context from pdf1
+2025-10-17 12:18:09,452 - INFO - Retrieved 3 documents from pdf1
+2025-10-17 12:18:09,452 - INFO - Sending query to LLM
+2025-10-17 12:18:09,466 - ERROR - Error invoking LLM: 1 validation error for ChatOpenAI
+  Value error, Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. [type=value_error, input_value={'temperature': 0, 'model...ne, 'http_client': None}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error

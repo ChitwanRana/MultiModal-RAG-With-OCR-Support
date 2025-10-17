@@ -1,0 +1,1310 @@
+2025-10-17 12:48:06,812 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 12:48:06,813 - embeddings - INFO - Initializing embedding model: all-MiniLM-L6-v2
+2025-10-17 12:55:49,508 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 12:56:28,106 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 12:56:32,442 - httpx - INFO - HTTP Request: POST https://ai-mukeshcd11007490ai050748139374.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-10-17 12:59:42,771 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 12:59:42,771 - embeddings - INFO - Initializing embedding model: all-MiniLM-L6-v2
+2025-10-17 12:59:58,178 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-10-17 12:59:58,178 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 13:00:05,798 - embeddings - INFO - Successfully initialized embedding model: all-MiniLM-L6-v2
+2025-10-17 13:00:05,798 - database - INFO - ChromaManager initialized
+2025-10-17 13:00:07,046 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:00:07,046 - file_utils - INFO - FileManager initialized
+2025-10-17 13:00:07,046 - main - INFO - Application components initialized
+2025-10-17 13:04:55,554 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:04:56,679 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:05:10,600 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:05:11,577 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:05:14,143 - httpx - INFO - HTTP Request: POST https://ai-mukeshcd11007490ai050748139374.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2024-12-01-preview "HTTP/1.1 404 DeploymentNotFound"
+2025-10-17 13:05:14,143 - embeddings - ERROR - Error embedding query: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}
+2025-10-17 13:08:25,548 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:08:25,549 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 13:08:25,549 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 13:08:26,349 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:08:52,045 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:08:52,045 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 13:08:52,045 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 13:08:52,856 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:08:55,140 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:09:10,234 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:09:10,234 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 13:09:10,234 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 13:09:11,049 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:09:13,337 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:10:28,907 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:10:28,907 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 13:10:28,907 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 13:10:29,840 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:10:29,840 - database - INFO - ChromaManager initialized
+2025-10-17 13:11:26,378 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:11:26,378 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:11:26,385 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 13:11:26,385 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 13:11:27,938 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:11:27,938 - database - INFO - ChromaManager initialized
+2025-10-17 13:11:28,687 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:11:28,687 - file_utils - INFO - FileManager initialized
+2025-10-17 13:11:28,687 - main - INFO - Application components initialized
+2025-10-17 13:11:58,995 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:11:58,997 - database - INFO - ChromaManager initialized
+2025-10-17 13:11:59,844 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:11:59,844 - file_utils - INFO - FileManager initialized
+2025-10-17 13:11:59,844 - main - INFO - Application components initialized
+2025-10-17 13:11:59,844 - main - INFO - Received 1 uploaded files
+2025-10-17 13:11:59,844 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:11:59,861 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:11:59,861 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:12:02,589 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:12:02,591 - database - INFO - ChromaManager initialized
+2025-10-17 13:12:03,592 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:12:03,592 - file_utils - INFO - FileManager initialized
+2025-10-17 13:12:03,592 - main - INFO - Application components initialized
+2025-10-17 13:12:03,609 - main - INFO - Received 1 uploaded files
+2025-10-17 13:12:03,609 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:12:03,609 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:12:03,609 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:12:03,609 - main - INFO - Building knowledge base triggered by user
+2025-10-17 13:12:03,609 - main - INFO - Starting PDF loading process
+2025-10-17 13:12:03,609 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 13:12:03,609 - file_utils - INFO - Found 2 PDF files: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 13:12:03,609 - main - INFO - Found 2 PDF files: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 13:12:03,609 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 13:12:03,609 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:12:03,609 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:12:03,754 - pdf_processor - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:12:03,755 - pdf_processor - INFO - Text split into 6 chunks
+2025-10-17 13:12:03,756 - pdf_processor - INFO - Created 6 documents for pdf1
+2025-10-17 13:12:03,757 - pdf_processor - INFO - Successfully processed pdf1 into 6 documents
+2025-10-17 13:12:03,757 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 13:12:03,759 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1
+2025-10-17 13:12:05,874 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 13:12:14,740 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:12:16,975 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 13:12:16,976 - main - ERROR - Error processing pdf1.pdf as pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 13:12:16,976 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 13:12:16,976 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:12:16,976 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:12:16,978 - pdf_processor - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:12:16,978 - pdf_processor - INFO - Text split into 0 chunks
+2025-10-17 13:12:16,979 - pdf_processor - INFO - Created 0 documents for pdf2
+2025-10-17 13:12:16,979 - pdf_processor - INFO - Successfully processed pdf2 into 0 documents
+2025-10-17 13:12:16,979 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 13:12:16,979 - database - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2
+2025-10-17 13:12:16,982 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 13:12:17,033 - database - ERROR - Error creating collection for pdf2: Expected Embeddings to be non-empty list or numpy array, got [] in upsert.
+2025-10-17 13:12:17,033 - main - ERROR - Error processing pdf2.pdf as pdf2: Expected Embeddings to be non-empty list or numpy array, got [] in upsert.
+2025-10-17 13:12:17,034 - main - INFO - PDF loading completed. Created 0 collections
+2025-10-17 13:12:17,034 - main - INFO - Knowledge base built successfully with 0 collections
+2025-10-17 13:18:40,599 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:18:40,599 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:18:40,599 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 13:18:40,599 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 13:18:41,542 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:18:41,542 - database - INFO - ChromaManager initialized
+2025-10-17 13:18:41,542 - pdf_processor - INFO - Processing PDF pdf1_test from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:18:41,542 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:18:41,625 - pdf_processor - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:18:41,628 - pdf_processor - INFO - Text split into 6 chunks
+2025-10-17 13:18:41,628 - pdf_processor - INFO - Created 6 documents for pdf1_test
+2025-10-17 13:18:41,628 - pdf_processor - INFO - Successfully processed pdf1_test into 6 documents
+2025-10-17 13:18:41,628 - database - INFO - Creating Chroma collection for pdf1_test
+2025-10-17 13:18:41,628 - database - INFO - Creating Chroma database for pdf1_test at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1_test with 6 documents
+2025-10-17 13:18:41,628 - database - ERROR - Error creating collection for pdf1_test: Could not import chromadb python package. Please install it with `pip install chromadb`.
+2025-10-17 13:22:28,664 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:22:28,664 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:22:28,664 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 13:22:28,664 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 13:22:29,647 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:22:29,662 - database - INFO - ChromaManager initialized
+2025-10-17 13:22:29,662 - pdf_processor - INFO - Processing PDF pdf1_test from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:22:29,662 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:22:29,733 - pdf_processor - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:22:29,733 - pdf_processor - INFO - Text split into 6 chunks
+2025-10-17 13:22:29,733 - pdf_processor - INFO - Created 6 documents for pdf1_test
+2025-10-17 13:22:29,733 - pdf_processor - INFO - Successfully processed pdf1_test into 6 documents
+2025-10-17 13:22:29,733 - database - INFO - Creating Chroma collection for pdf1_test
+2025-10-17 13:22:29,733 - database - INFO - Creating Chroma database for pdf1_test at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1_test with 6 documents
+2025-10-17 13:22:30,230 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 13:22:32,647 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:22:33,546 - database - INFO - Successfully created and persisted collection for pdf1_test
+2025-10-17 13:23:01,970 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:23:01,970 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:23:01,970 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 13:23:01,970 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 13:23:02,736 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:23:02,736 - database - INFO - ChromaManager initialized
+2025-10-17 13:23:02,736 - pdf_processor - INFO - Processing PDF pdf2_test from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:23:02,736 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:23:02,736 - pdf_processor - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:23:02,751 - pdf_processor - INFO - Text split into 0 chunks
+2025-10-17 13:23:02,751 - pdf_processor - INFO - Created 0 documents for pdf2_test
+2025-10-17 13:23:02,751 - pdf_processor - INFO - Successfully processed pdf2_test into 0 documents
+2025-10-17 13:23:02,752 - database - INFO - Creating Chroma collection for pdf2_test
+2025-10-17 13:23:02,752 - database - WARNING - No documents provided for pdf2_test. Skipping collection creation.
+2025-10-17 13:24:56,025 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:24:56,025 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:24:56,025 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 13:24:56,025 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 13:24:57,031 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:24:57,031 - database - INFO - ChromaManager initialized
+2025-10-17 13:24:57,497 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:24:57,497 - file_utils - INFO - FileManager initialized
+2025-10-17 13:24:57,497 - main - INFO - Application components initialized
+2025-10-17 13:26:28,878 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:26:28,894 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:26:28,894 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 13:26:28,894 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 13:26:30,757 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 13:26:30,757 - database - INFO - ChromaManager initialized
+2025-10-17 13:26:31,632 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:26:31,632 - file_utils - INFO - FileManager initialized
+2025-10-17 13:26:31,632 - main - INFO - Application components initialized
+2025-10-17 13:27:14,288 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:27:14,289 - database - INFO - ChromaManager initialized
+2025-10-17 13:27:15,222 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:15,222 - file_utils - INFO - FileManager initialized
+2025-10-17 13:27:15,222 - main - INFO - Application components initialized
+2025-10-17 13:27:15,222 - main - INFO - Received 1 uploaded files
+2025-10-17 13:27:15,222 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:15,233 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:15,233 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:17,108 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:27:17,109 - database - INFO - ChromaManager initialized
+2025-10-17 13:27:17,836 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:17,836 - file_utils - INFO - FileManager initialized
+2025-10-17 13:27:17,836 - main - INFO - Application components initialized
+2025-10-17 13:27:17,836 - main - INFO - Received 1 uploaded files
+2025-10-17 13:27:17,836 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:17,836 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:17,836 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:17,836 - main - INFO - Building knowledge base triggered by user
+2025-10-17 13:27:17,836 - main - INFO - Starting PDF loading process
+2025-10-17 13:27:17,836 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 13:27:17,849 - file_utils - INFO - Found 2 PDF files: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 13:27:17,850 - main - INFO - Found 2 PDF files: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 13:27:17,850 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 13:27:17,850 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:17,850 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:17,982 - pdf_processor - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:17,983 - pdf_processor - INFO - Text split into 6 chunks
+2025-10-17 13:27:17,983 - pdf_processor - INFO - Created 6 documents for pdf1
+2025-10-17 13:27:17,983 - pdf_processor - INFO - Successfully processed pdf1 into 6 documents
+2025-10-17 13:27:17,983 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 13:27:17,985 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 6 documents
+2025-10-17 13:27:19,000 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 13:27:20,053 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:27:20,054 - database - INFO - ChromaManager initialized
+2025-10-17 13:27:21,150 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:21,150 - file_utils - INFO - FileManager initialized
+2025-10-17 13:27:21,150 - main - INFO - Application components initialized
+2025-10-17 13:27:21,150 - main - INFO - Received 1 uploaded files
+2025-10-17 13:27:21,150 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:21,150 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:21,150 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:21,150 - main - INFO - Building knowledge base triggered by user
+2025-10-17 13:27:21,150 - main - INFO - Starting PDF loading process
+2025-10-17 13:27:21,150 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 13:27:21,150 - file_utils - INFO - Found 2 PDF files: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 13:27:21,150 - main - INFO - Found 2 PDF files: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 13:27:21,150 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 13:27:21,150 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:21,150 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:21,234 - pdf_processor - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:21,234 - pdf_processor - INFO - Text split into 6 chunks
+2025-10-17 13:27:21,234 - pdf_processor - INFO - Created 6 documents for pdf1
+2025-10-17 13:27:21,234 - pdf_processor - INFO - Successfully processed pdf1 into 6 documents
+2025-10-17 13:27:21,234 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 13:27:21,234 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 6 documents
+2025-10-17 13:27:22,115 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:27:22,657 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 13:27:22,657 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 13:27:22,658 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 13:27:22,662 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 13:27:23,302 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:27:23,433 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 13:27:23,433 - main - INFO - Successfully created collection for pdf1
+2025-10-17 13:27:23,433 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 13:27:23,433 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:23,433 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:23,433 - pdf_processor - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:23,433 - pdf_processor - INFO - Text split into 0 chunks
+2025-10-17 13:27:23,433 - pdf_processor - INFO - Created 0 documents for pdf2
+2025-10-17 13:27:23,433 - pdf_processor - INFO - Successfully processed pdf2 into 0 documents
+2025-10-17 13:27:23,433 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 13:27:23,433 - database - WARNING - No documents provided for pdf2. Skipping collection creation.
+2025-10-17 13:27:23,433 - main - WARNING - Skipped creating collection for pdf2 (no documents)
+2025-10-17 13:27:23,447 - main - INFO - PDF loading completed. Created 1 collections
+2025-10-17 13:27:23,797 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:27:24,163 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:27:24,164 - database - INFO - ChromaManager initialized
+2025-10-17 13:27:24,528 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 13:27:24,528 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 13:27:24,528 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 13:27:24,864 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:24,864 - file_utils - INFO - FileManager initialized
+2025-10-17 13:27:24,864 - main - INFO - Application components initialized
+2025-10-17 13:27:24,864 - main - INFO - Received 1 uploaded files
+2025-10-17 13:27:24,864 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:24,882 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:24,884 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:24,886 - main - INFO - Building knowledge base triggered by user
+2025-10-17 13:27:24,886 - main - INFO - Starting PDF loading process
+2025-10-17 13:27:24,886 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 13:27:24,886 - file_utils - INFO - Found 2 PDF files: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 13:27:24,886 - main - INFO - Found 2 PDF files: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 13:27:24,886 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 13:27:24,886 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:24,886 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:24,953 - pdf_processor - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:24,954 - pdf_processor - INFO - Text split into 6 chunks
+2025-10-17 13:27:24,955 - pdf_processor - INFO - Created 6 documents for pdf1
+2025-10-17 13:27:24,955 - pdf_processor - INFO - Successfully processed pdf1 into 6 documents
+2025-10-17 13:27:24,955 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 13:27:24,956 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 6 documents
+2025-10-17 13:27:25,064 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:27:25,114 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 13:27:25,115 - main - INFO - Successfully created collection for pdf1
+2025-10-17 13:27:25,115 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 13:27:25,115 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:25,115 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:25,115 - pdf_processor - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:25,115 - pdf_processor - INFO - Text split into 0 chunks
+2025-10-17 13:27:25,115 - pdf_processor - INFO - Created 0 documents for pdf2
+2025-10-17 13:27:25,115 - pdf_processor - INFO - Successfully processed pdf2 into 0 documents
+2025-10-17 13:27:25,115 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 13:27:25,115 - database - WARNING - No documents provided for pdf2. Skipping collection creation.
+2025-10-17 13:27:25,115 - main - WARNING - Skipped creating collection for pdf2 (no documents)
+2025-10-17 13:27:25,115 - main - INFO - PDF loading completed. Created 1 collections
+2025-10-17 13:27:25,591 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:27:25,759 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 13:27:25,759 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 13:27:25,759 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 13:27:26,331 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:27:26,375 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 13:27:26,375 - main - INFO - Successfully created collection for pdf1
+2025-10-17 13:27:26,375 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 13:27:26,375 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:26,378 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:26,380 - pdf_processor - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 13:27:26,381 - pdf_processor - INFO - Text split into 0 chunks
+2025-10-17 13:27:26,382 - pdf_processor - INFO - Created 0 documents for pdf2
+2025-10-17 13:27:26,382 - pdf_processor - INFO - Successfully processed pdf2 into 0 documents
+2025-10-17 13:27:26,382 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 13:27:26,383 - database - WARNING - No documents provided for pdf2. Skipping collection creation.
+2025-10-17 13:27:26,383 - main - WARNING - Skipped creating collection for pdf2 (no documents)
+2025-10-17 13:27:26,383 - main - INFO - PDF loading completed. Created 1 collections
+2025-10-17 13:27:26,384 - main - INFO - Knowledge base built successfully with 1 collections
+2025-10-17 13:27:47,899 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:27:47,900 - database - INFO - ChromaManager initialized
+2025-10-17 13:27:48,009 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 13:27:48,011 - database - INFO - ChromaManager initialized
+2025-10-17 13:27:49,073 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:49,073 - file_utils - INFO - FileManager initialized
+2025-10-17 13:27:49,073 - main - INFO - Application components initialized
+2025-10-17 13:27:49,240 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 13:27:49,240 - file_utils - INFO - FileManager initialized
+2025-10-17 13:27:49,240 - main - INFO - Application components initialized
+2025-10-17 13:27:49,240 - main - INFO - Received 1 uploaded files
+2025-10-17 13:27:49,255 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:49,258 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:49,259 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 13:27:49,263 - main - INFO - User submitted query: what is docker
+
+2025-10-17 13:27:49,263 - main - INFO - Processing query: what is docker
+
+2025-10-17 13:27:49,263 - query_processor - INFO - Processing query: what is docker
+
+2025-10-17 13:27:49,266 - query_processor - INFO - Retrieving context for query: what is docker
+...
+2025-10-17 13:27:49,266 - query_processor - INFO - PDFs mentioned in query: []
+2025-10-17 13:27:49,266 - query_processor - INFO - No specific PDFs mentioned, searching all: ['pdf1']
+2025-10-17 13:27:49,266 - query_processor - INFO - Retrieving context from pdf1
+2025-10-17 13:27:51,185 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:27:51,262 - query_processor - INFO - Retrieved 3 documents from pdf1
+2025-10-17 13:27:51,262 - query_processor - INFO - Total context length: 3006 characters
+2025-10-17 13:27:51,262 - query_processor - INFO - Sending query to LLM
+2025-10-17 13:27:57,253 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 13:27:57,263 - query_processor - INFO - Successfully received response from LLM
+2025-10-17 17:42:25,551 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:42:25,551 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 17:42:25,551 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 17:42:25,551 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 17:42:28,485 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 17:42:28,485 - database - INFO - ChromaManager initialized
+2025-10-17 17:42:29,483 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:42:29,483 - file_utils - INFO - FileManager initialized
+2025-10-17 17:42:29,483 - main - INFO - Application components initialized
+2025-10-17 17:44:54,301 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:44:54,303 - database - INFO - ChromaManager initialized
+2025-10-17 17:44:56,561 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:44:56,563 - file_utils - INFO - FileManager initialized
+2025-10-17 17:44:56,563 - main - INFO - Application components initialized
+2025-10-17 17:44:56,571 - main - INFO - Received 1 uploaded files
+2025-10-17 17:44:56,575 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:44:56,579 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:44:56,579 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:44:58,390 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:44:58,392 - database - INFO - ChromaManager initialized
+2025-10-17 17:45:00,405 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:45:00,405 - file_utils - INFO - FileManager initialized
+2025-10-17 17:45:00,405 - main - INFO - Application components initialized
+2025-10-17 17:45:00,405 - main - INFO - Received 1 uploaded files
+2025-10-17 17:45:00,405 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:00,417 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:00,420 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:00,427 - main - INFO - Building knowledge base triggered by user
+2025-10-17 17:45:00,427 - main - INFO - Starting PDF loading process
+2025-10-17 17:45:00,427 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 17:45:00,427 - file_utils - INFO - Found 2 PDF files: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 17:45:00,427 - main - INFO - Found 2 PDF files: ['pdf1.pdf', 'pdf2.pdf']
+2025-10-17 17:45:00,431 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 17:45:00,431 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:00,431 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:00,666 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:00,669 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:45:00,671 - pdf_processor - INFO - Created 27 documents for pdf1
+2025-10-17 17:45:00,671 - pdf_processor - INFO - Successfully processed pdf1 into 27 documents
+2025-10-17 17:45:00,671 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:45:00,673 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 27 documents
+2025-10-17 17:45:02,827 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 17:45:07,395 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:45:09,515 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:45:09,517 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:45:09,519 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:45:09,523 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 17:45:12,003 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:45:12,822 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:45:12,822 - main - INFO - Successfully created collection for pdf1
+2025-10-17 17:45:12,822 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 17:45:12,822 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:45:12,822 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:45:12,836 - pdf_processor - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:45:12,838 - pdf_processor - INFO - Text split into 0 chunks
+2025-10-17 17:45:12,841 - pdf_processor - INFO - Created 0 documents for pdf2
+2025-10-17 17:45:12,841 - pdf_processor - INFO - Successfully processed pdf2 into 0 documents
+2025-10-17 17:45:12,841 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:45:12,845 - database - WARNING - No documents provided for pdf2. Skipping collection creation.
+2025-10-17 17:45:12,845 - main - WARNING - Skipped creating collection for pdf2 (no documents)
+2025-10-17 17:45:12,845 - main - INFO - PDF loading completed. Created 1 collections
+2025-10-17 17:45:12,848 - main - INFO - Knowledge base built successfully with 1 collections
+2025-10-17 17:45:30,716 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:45:30,720 - database - INFO - ChromaManager initialized
+2025-10-17 17:45:30,870 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:45:30,870 - database - INFO - ChromaManager initialized
+2025-10-17 17:45:33,800 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:45:33,800 - file_utils - INFO - FileManager initialized
+2025-10-17 17:45:33,800 - main - INFO - Application components initialized
+2025-10-17 17:45:34,059 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:45:34,078 - file_utils - INFO - FileManager initialized
+2025-10-17 17:45:34,078 - main - INFO - Application components initialized
+2025-10-17 17:45:34,078 - main - INFO - Received 1 uploaded files
+2025-10-17 17:45:34,078 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:34,091 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:34,095 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:45:34,104 - main - INFO - User submitted query: summarize this 
+
+2025-10-17 17:45:34,106 - main - INFO - Processing query: summarize this 
+
+2025-10-17 17:45:34,107 - query_processor - INFO - Processing query: summarize this 
+
+2025-10-17 17:45:34,108 - query_processor - INFO - Retrieving context for query: summarize this 
+...
+2025-10-17 17:45:34,108 - query_processor - INFO - PDFs mentioned in query: []
+2025-10-17 17:45:34,108 - query_processor - INFO - No specific PDFs mentioned, searching all: ['pdf1']
+2025-10-17 17:45:34,111 - query_processor - INFO - Retrieving context from pdf1
+2025-10-17 17:45:36,465 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:45:36,563 - query_processor - INFO - Retrieved 3 documents from pdf1
+2025-10-17 17:45:36,563 - query_processor - INFO - Total context length: 2959 characters
+2025-10-17 17:45:36,563 - query_processor - INFO - Sending query to LLM
+2025-10-17 17:45:44,415 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:45:44,444 - query_processor - INFO - Successfully received response from LLM
+2025-10-17 17:46:09,087 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:46:09,089 - database - INFO - ChromaManager initialized
+2025-10-17 17:46:09,191 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:46:09,191 - database - INFO - ChromaManager initialized
+2025-10-17 17:46:10,396 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:46:10,396 - database - INFO - ChromaManager initialized
+2025-10-17 17:46:12,421 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:46:12,421 - file_utils - INFO - FileManager initialized
+2025-10-17 17:46:12,421 - main - INFO - Application components initialized
+2025-10-17 17:46:12,707 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:46:12,710 - file_utils - INFO - FileManager initialized
+2025-10-17 17:46:12,710 - main - INFO - Application components initialized
+2025-10-17 17:46:13,466 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:46:13,466 - file_utils - INFO - FileManager initialized
+2025-10-17 17:46:13,466 - main - INFO - Application components initialized
+2025-10-17 17:46:13,466 - main - INFO - Received 1 uploaded files
+2025-10-17 17:46:13,474 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:46:13,478 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:46:13,481 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:46:13,488 - main - INFO - User submitted query: what is thewater footprint level of beef 
+2025-10-17 17:46:13,490 - main - INFO - Processing query: what is thewater footprint level of beef 
+2025-10-17 17:46:13,490 - query_processor - INFO - Processing query: what is thewater footprint level of beef 
+2025-10-17 17:46:13,492 - query_processor - INFO - Retrieving context for query: what is thewater footprint level of beef ...
+2025-10-17 17:46:13,492 - query_processor - INFO - PDFs mentioned in query: []
+2025-10-17 17:46:13,492 - query_processor - INFO - No specific PDFs mentioned, searching all: ['pdf1']
+2025-10-17 17:46:13,494 - query_processor - INFO - Retrieving context from pdf1
+2025-10-17 17:46:15,885 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:46:15,891 - query_processor - INFO - Retrieved 3 documents from pdf1
+2025-10-17 17:46:15,891 - query_processor - INFO - Total context length: 3008 characters
+2025-10-17 17:46:15,891 - query_processor - INFO - Sending query to LLM
+2025-10-17 17:46:21,617 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:46:21,617 - query_processor - INFO - Successfully received response from LLM
+2025-10-17 17:47:01,972 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:47:01,972 - database - INFO - ChromaManager initialized
+2025-10-17 17:47:04,182 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:47:04,182 - file_utils - INFO - FileManager initialized
+2025-10-17 17:47:04,182 - main - INFO - Application components initialized
+2025-10-17 17:47:04,191 - main - INFO - Received 3 uploaded files
+2025-10-17 17:47:04,191 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:04,200 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:04,202 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:04,202 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:04,208 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:04,208 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:04,212 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:47:04,217 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:47:04,220 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:47:05,869 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:47:05,872 - database - INFO - ChromaManager initialized
+2025-10-17 17:47:07,268 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:47:07,272 - database - INFO - ChromaManager initialized
+2025-10-17 17:47:08,356 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:47:08,356 - file_utils - INFO - FileManager initialized
+2025-10-17 17:47:08,358 - main - INFO - Application components initialized
+2025-10-17 17:47:09,699 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:47:09,699 - file_utils - INFO - FileManager initialized
+2025-10-17 17:47:09,699 - main - INFO - Application components initialized
+2025-10-17 17:47:09,711 - main - INFO - Received 2 uploaded files
+2025-10-17 17:47:09,714 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:09,720 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:09,723 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:09,724 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:09,731 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:09,731 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:09,738 - main - INFO - Building knowledge base triggered by user
+2025-10-17 17:47:09,741 - main - INFO - Starting PDF loading process
+2025-10-17 17:47:09,743 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 17:47:09,745 - file_utils - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:47:09,747 - main - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:47:09,748 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 17:47:09,748 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:09,749 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:09,873 - pdf_processor - INFO - Successfully extracted text from 2 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:09,876 - pdf_processor - INFO - Text split into 5 chunks
+2025-10-17 17:47:09,877 - pdf_processor - INFO - Created 5 documents for pdf1
+2025-10-17 17:47:09,877 - pdf_processor - INFO - Successfully processed pdf1 into 5 documents
+2025-10-17 17:47:09,877 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:47:09,880 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 5 documents
+2025-10-17 17:47:13,534 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:47:14,280 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:47:14,280 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:47:14,280 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:47:14,879 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:47:14,984 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:47:14,984 - main - INFO - Successfully created collection for pdf1
+2025-10-17 17:47:14,984 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 17:47:14,995 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:14,995 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:15,074 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:15,079 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:47:15,079 - pdf_processor - INFO - Created 27 documents for pdf2
+2025-10-17 17:47:15,079 - pdf_processor - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:47:15,083 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:47:15,083 - database - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:47:15,091 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 17:47:16,612 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:47:17,262 - database - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:47:17,262 - main - INFO - Successfully created collection for pdf2
+2025-10-17 17:47:17,262 - main - INFO - Processing pdf3.pdf as pdf3
+2025-10-17 17:47:17,262 - pdf_processor - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:47:17,262 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:47:17,407 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:47:17,411 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:47:17,411 - pdf_processor - INFO - Created 27 documents for pdf3
+2025-10-17 17:47:17,411 - pdf_processor - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:47:17,411 - database - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:47:17,419 - database - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:47:17,429 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 17:47:18,561 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:47:19,143 - database - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:47:19,144 - main - INFO - Successfully created collection for pdf3
+2025-10-17 17:47:19,144 - main - INFO - PDF loading completed. Created 3 collections
+2025-10-17 17:47:19,144 - main - INFO - Knowledge base built successfully with 3 collections
+2025-10-17 17:47:53,624 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:47:53,630 - database - INFO - ChromaManager initialized
+2025-10-17 17:47:53,707 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:47:53,707 - database - INFO - ChromaManager initialized
+2025-10-17 17:47:56,690 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:47:56,690 - file_utils - INFO - FileManager initialized
+2025-10-17 17:47:56,692 - main - INFO - Application components initialized
+2025-10-17 17:47:56,923 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:47:56,941 - file_utils - INFO - FileManager initialized
+2025-10-17 17:47:56,941 - main - INFO - Application components initialized
+2025-10-17 17:47:56,941 - main - INFO - Received 2 uploaded files
+2025-10-17 17:47:56,941 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:56,956 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:56,957 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:47:56,961 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:56,965 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:56,970 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:47:56,970 - main - INFO - User submitted query: give me insights of both the pdfs 
+2025-10-17 17:47:56,970 - main - INFO - Processing query: give me insights of both the pdfs 
+2025-10-17 17:47:56,980 - query_processor - INFO - Processing query: give me insights of both the pdfs 
+2025-10-17 17:47:56,981 - query_processor - INFO - Retrieving context for query: give me insights of both the pdfs ...
+2025-10-17 17:47:56,982 - query_processor - INFO - PDFs mentioned in query: []
+2025-10-17 17:47:56,982 - query_processor - INFO - No specific PDFs mentioned, searching all: ['pdf1', 'pdf2', 'pdf3']
+2025-10-17 17:47:56,982 - query_processor - INFO - Retrieving context from pdf1
+2025-10-17 17:48:02,587 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:48:02,596 - query_processor - INFO - Retrieved 3 documents from pdf1
+2025-10-17 17:48:02,596 - query_processor - INFO - Retrieving context from pdf2
+2025-10-17 17:48:03,086 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:48:03,187 - query_processor - INFO - Retrieved 3 documents from pdf2
+2025-10-17 17:48:03,187 - query_processor - INFO - Retrieving context from pdf3
+2025-10-17 17:48:03,585 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:48:03,645 - query_processor - INFO - Retrieved 3 documents from pdf3
+2025-10-17 17:48:03,645 - query_processor - INFO - Total context length: 7166 characters
+2025-10-17 17:48:03,645 - query_processor - INFO - Sending query to LLM
+2025-10-17 17:48:13,026 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:48:13,036 - query_processor - INFO - Successfully received response from LLM
+2025-10-17 17:48:29,306 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:48:29,306 - database - INFO - ChromaManager initialized
+2025-10-17 17:48:29,879 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:48:29,884 - database - INFO - ChromaManager initialized
+2025-10-17 17:48:31,335 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:48:31,336 - file_utils - INFO - FileManager initialized
+2025-10-17 17:48:31,336 - main - INFO - Application components initialized
+2025-10-17 17:48:31,549 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:48:31,549 - file_utils - INFO - FileManager initialized
+2025-10-17 17:48:31,549 - main - INFO - Application components initialized
+2025-10-17 17:48:47,369 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:48:47,369 - database - INFO - ChromaManager initialized
+2025-10-17 17:48:49,580 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:48:49,581 - file_utils - INFO - FileManager initialized
+2025-10-17 17:48:49,581 - main - INFO - Application components initialized
+2025-10-17 17:48:49,583 - main - INFO - Received 1 uploaded files
+2025-10-17 17:48:49,583 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:48:49,589 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:48:49,589 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:02,793 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:49:02,797 - database - INFO - ChromaManager initialized
+2025-10-17 17:49:04,333 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:49:04,333 - file_utils - INFO - FileManager initialized
+2025-10-17 17:49:04,333 - main - INFO - Application components initialized
+2025-10-17 17:49:04,345 - main - INFO - Received 1 uploaded files
+2025-10-17 17:49:04,345 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:04,348 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:04,348 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:04,352 - main - INFO - Building knowledge base triggered by user
+2025-10-17 17:49:04,353 - main - INFO - Starting PDF loading process
+2025-10-17 17:49:04,354 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 17:49:04,354 - file_utils - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:49:04,356 - main - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:49:04,357 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 17:49:04,357 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:04,357 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:04,382 - pdf_processor - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:04,382 - pdf_processor - INFO - Text split into 0 chunks
+2025-10-17 17:49:04,382 - pdf_processor - INFO - Created 0 documents for pdf1
+2025-10-17 17:49:04,386 - pdf_processor - INFO - Successfully processed pdf1 into 0 documents
+2025-10-17 17:49:04,386 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:49:04,386 - database - WARNING - No documents provided for pdf1. Skipping collection creation.
+2025-10-17 17:49:04,387 - main - WARNING - Skipped creating collection for pdf1 (no documents)
+2025-10-17 17:49:04,387 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 17:49:04,387 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:49:04,387 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:49:04,435 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:49:04,443 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:49:04,445 - pdf_processor - INFO - Created 27 documents for pdf2
+2025-10-17 17:49:04,446 - pdf_processor - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:49:04,446 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:49:04,446 - database - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:49:07,348 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:49:08,698 - database - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:49:08,698 - main - INFO - Successfully created collection for pdf2
+2025-10-17 17:49:08,703 - main - INFO - Processing pdf3.pdf as pdf3
+2025-10-17 17:49:08,703 - pdf_processor - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:49:08,703 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:49:08,740 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:49:08,743 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:49:08,743 - pdf_processor - INFO - Created 27 documents for pdf3
+2025-10-17 17:49:08,743 - pdf_processor - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:49:08,745 - database - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:49:08,746 - database - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:49:09,762 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:49:10,426 - database - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:49:10,426 - main - INFO - Successfully created collection for pdf3
+2025-10-17 17:49:10,426 - main - INFO - PDF loading completed. Created 2 collections
+2025-10-17 17:49:10,426 - main - INFO - Knowledge base built successfully with 2 collections
+2025-10-17 17:49:25,493 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:49:25,498 - database - INFO - ChromaManager initialized
+2025-10-17 17:49:26,682 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:49:26,682 - file_utils - INFO - FileManager initialized
+2025-10-17 17:49:26,682 - main - INFO - Application components initialized
+2025-10-17 17:49:26,682 - main - INFO - Received 1 uploaded files
+2025-10-17 17:49:26,682 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:26,690 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:26,691 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:44,689 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:49:44,692 - database - INFO - ChromaManager initialized
+2025-10-17 17:49:44,822 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:49:44,829 - database - INFO - ChromaManager initialized
+2025-10-17 17:49:47,877 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:49:47,879 - file_utils - INFO - FileManager initialized
+2025-10-17 17:49:47,880 - main - INFO - Application components initialized
+2025-10-17 17:49:48,163 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:49:48,163 - file_utils - INFO - FileManager initialized
+2025-10-17 17:49:48,163 - main - INFO - Application components initialized
+2025-10-17 17:49:48,172 - main - INFO - Received 1 uploaded files
+2025-10-17 17:49:48,174 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:48,176 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:48,176 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:49:48,184 - main - INFO - User submitted query: what is the duration of internship 
+2025-10-17 17:49:48,185 - main - INFO - Processing query: what is the duration of internship 
+2025-10-17 17:49:48,185 - query_processor - INFO - Processing query: what is the duration of internship 
+2025-10-17 17:49:48,185 - query_processor - INFO - Retrieving context for query: what is the duration of internship ...
+2025-10-17 17:49:48,185 - query_processor - INFO - PDFs mentioned in query: []
+2025-10-17 17:49:48,188 - query_processor - INFO - No specific PDFs mentioned, searching all: ['pdf2', 'pdf3']
+2025-10-17 17:49:48,189 - query_processor - INFO - Retrieving context from pdf2
+2025-10-17 17:49:51,543 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:49:51,561 - query_processor - INFO - Retrieved 3 documents from pdf2
+2025-10-17 17:49:51,561 - query_processor - INFO - Retrieving context from pdf3
+2025-10-17 17:49:52,360 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:49:52,377 - query_processor - INFO - Retrieved 3 documents from pdf3
+2025-10-17 17:49:52,377 - query_processor - INFO - Total context length: 6006 characters
+2025-10-17 17:49:52,379 - query_processor - INFO - Sending query to LLM
+2025-10-17 17:50:00,038 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:50:00,038 - query_processor - INFO - Successfully received response from LLM
+2025-10-17 17:50:19,509 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:50:19,509 - database - INFO - ChromaManager initialized
+2025-10-17 17:50:21,565 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:50:21,565 - file_utils - INFO - FileManager initialized
+2025-10-17 17:50:21,565 - main - INFO - Application components initialized
+2025-10-17 17:50:21,565 - main - INFO - Received 1 uploaded files
+2025-10-17 17:50:21,572 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:50:21,578 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:50:21,580 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:50:21,584 - main - INFO - Building knowledge base triggered by user
+2025-10-17 17:50:21,584 - main - INFO - Starting PDF loading process
+2025-10-17 17:50:21,589 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 17:50:21,590 - file_utils - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:50:21,590 - main - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:50:21,590 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 17:50:21,590 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:50:21,590 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:50:21,640 - pdf_processor - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:50:21,643 - pdf_processor - INFO - Text split into 0 chunks
+2025-10-17 17:50:21,644 - pdf_processor - INFO - Created 0 documents for pdf1
+2025-10-17 17:50:21,644 - pdf_processor - INFO - Successfully processed pdf1 into 0 documents
+2025-10-17 17:50:21,644 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:50:21,644 - database - WARNING - No documents provided for pdf1. Skipping collection creation.
+2025-10-17 17:50:21,644 - main - WARNING - Skipped creating collection for pdf1 (no documents)
+2025-10-17 17:50:21,647 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 17:50:21,650 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:50:21,651 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:50:21,750 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:50:21,755 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:50:21,755 - pdf_processor - INFO - Created 27 documents for pdf2
+2025-10-17 17:50:21,755 - pdf_processor - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:50:21,755 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:50:21,758 - database - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:50:24,939 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:50:27,296 - database - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:50:27,296 - main - INFO - Successfully created collection for pdf2
+2025-10-17 17:50:27,296 - main - INFO - Processing pdf3.pdf as pdf3
+2025-10-17 17:50:27,296 - pdf_processor - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:50:27,299 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:50:27,332 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:50:27,334 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:50:27,334 - pdf_processor - INFO - Created 27 documents for pdf3
+2025-10-17 17:50:27,336 - pdf_processor - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:50:27,337 - database - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:50:27,338 - database - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:50:28,334 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:50:29,208 - database - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:50:29,213 - main - INFO - Successfully created collection for pdf3
+2025-10-17 17:50:29,213 - main - INFO - PDF loading completed. Created 2 collections
+2025-10-17 17:50:29,215 - main - INFO - Knowledge base built successfully with 2 collections
+2025-10-17 17:51:28,229 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:51:28,231 - database - INFO - ChromaManager initialized
+2025-10-17 17:51:28,328 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:51:28,333 - database - INFO - ChromaManager initialized
+2025-10-17 17:51:31,500 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:51:31,500 - file_utils - INFO - FileManager initialized
+2025-10-17 17:51:31,500 - main - INFO - Application components initialized
+2025-10-17 17:51:31,769 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:51:31,785 - file_utils - INFO - FileManager initialized
+2025-10-17 17:51:31,785 - main - INFO - Application components initialized
+2025-10-17 17:51:31,785 - main - INFO - Received 1 uploaded files
+2025-10-17 17:51:31,785 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:51:31,804 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:51:31,804 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:51:31,817 - main - INFO - User submitted query: summarize this pdf 
+2025-10-17 17:51:31,819 - main - INFO - Processing query: summarize this pdf 
+2025-10-17 17:51:31,819 - query_processor - INFO - Processing query: summarize this pdf 
+2025-10-17 17:51:31,819 - query_processor - INFO - Retrieving context for query: summarize this pdf ...
+2025-10-17 17:51:31,819 - query_processor - INFO - PDFs mentioned in query: []
+2025-10-17 17:51:31,825 - query_processor - INFO - No specific PDFs mentioned, searching all: ['pdf2', 'pdf3']
+2025-10-17 17:51:31,825 - query_processor - INFO - Retrieving context from pdf2
+2025-10-17 17:51:33,610 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:51:33,614 - query_processor - INFO - Retrieved 3 documents from pdf2
+2025-10-17 17:51:33,614 - query_processor - INFO - Retrieving context from pdf3
+2025-10-17 17:51:34,027 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:51:34,033 - query_processor - INFO - Retrieved 3 documents from pdf3
+2025-10-17 17:51:34,035 - query_processor - INFO - Total context length: 6018 characters
+2025-10-17 17:51:34,036 - query_processor - INFO - Sending query to LLM
+2025-10-17 17:51:42,331 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:51:42,337 - query_processor - INFO - Successfully received response from LLM
+2025-10-17 17:51:51,583 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:51:51,586 - database - INFO - ChromaManager initialized
+2025-10-17 17:51:53,704 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:51:53,706 - file_utils - INFO - FileManager initialized
+2025-10-17 17:51:53,706 - main - INFO - Application components initialized
+2025-10-17 17:51:56,957 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:51:56,957 - database - INFO - ChromaManager initialized
+2025-10-17 17:51:58,662 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:51:58,662 - database - INFO - ChromaManager initialized
+2025-10-17 17:51:59,461 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:51:59,461 - file_utils - INFO - FileManager initialized
+2025-10-17 17:51:59,464 - main - INFO - Application components initialized
+2025-10-17 17:52:01,041 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:52:01,041 - file_utils - INFO - FileManager initialized
+2025-10-17 17:52:01,041 - main - INFO - Application components initialized
+2025-10-17 17:52:01,041 - main - INFO - Received 1 uploaded files
+2025-10-17 17:52:01,041 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:01,059 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:01,060 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:01,068 - main - INFO - Building knowledge base triggered by user
+2025-10-17 17:52:01,070 - main - INFO - Starting PDF loading process
+2025-10-17 17:52:01,070 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 17:52:01,070 - file_utils - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:52:01,070 - main - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:52:01,070 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 17:52:01,075 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:01,075 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:01,999 - pdf_processor - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:01,999 - pdf_processor - INFO - Text split into 2 chunks
+2025-10-17 17:52:01,999 - pdf_processor - INFO - Created 2 documents for pdf1
+2025-10-17 17:52:01,999 - pdf_processor - INFO - Successfully processed pdf1 into 2 documents
+2025-10-17 17:52:01,999 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:52:01,999 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 2 documents
+2025-10-17 17:52:02,282 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:52:02,286 - database - INFO - ChromaManager initialized
+2025-10-17 17:52:04,048 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:04,379 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:52:04,379 - file_utils - INFO - FileManager initialized
+2025-10-17 17:52:04,379 - main - INFO - Application components initialized
+2025-10-17 17:52:04,379 - main - INFO - Received 1 uploaded files
+2025-10-17 17:52:04,379 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:04,398 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:04,400 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:04,404 - main - INFO - Building knowledge base triggered by user
+2025-10-17 17:52:04,408 - main - INFO - Starting PDF loading process
+2025-10-17 17:52:04,410 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 17:52:04,411 - file_utils - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:52:04,411 - main - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:52:04,411 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 17:52:04,414 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:04,417 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:05,281 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:52:05,281 - pdf_processor - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:05,281 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:52:05,281 - pdf_processor - INFO - Text split into 2 chunks
+2025-10-17 17:52:05,281 - pdf_processor - INFO - Created 2 documents for pdf1
+2025-10-17 17:52:05,281 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:52:05,281 - pdf_processor - INFO - Successfully processed pdf1 into 2 documents
+2025-10-17 17:52:05,296 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:52:05,298 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 2 documents
+2025-10-17 17:52:06,219 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:06,298 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:52:06,306 - main - INFO - Successfully created collection for pdf1
+2025-10-17 17:52:06,308 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 17:52:06,308 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:06,309 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:06,397 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:06,403 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:52:06,403 - pdf_processor - INFO - Created 27 documents for pdf2
+2025-10-17 17:52:06,403 - pdf_processor - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:52:06,403 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:52:06,411 - database - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:52:07,047 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:07,422 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:52:07,426 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:52:07,426 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:52:07,819 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:08,544 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:08,585 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:52:08,585 - main - INFO - Successfully created collection for pdf1
+2025-10-17 17:52:08,593 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 17:52:08,593 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:08,597 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:08,697 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:52:08,701 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:52:08,704 - pdf_processor - INFO - Created 27 documents for pdf2
+2025-10-17 17:52:08,706 - pdf_processor - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:52:08,706 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:52:08,708 - database - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:52:10,087 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:10,841 - database - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:52:10,841 - main - INFO - Successfully created collection for pdf2
+2025-10-17 17:52:10,846 - main - INFO - Processing pdf3.pdf as pdf3
+2025-10-17 17:52:10,846 - pdf_processor - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:10,846 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:10,937 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:10,937 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:52:10,937 - pdf_processor - INFO - Created 27 documents for pdf3
+2025-10-17 17:52:10,945 - pdf_processor - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:52:10,947 - database - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:52:10,947 - database - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:52:11,312 - database - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:52:11,314 - main - INFO - Successfully created collection for pdf2
+2025-10-17 17:52:11,315 - main - INFO - Processing pdf3.pdf as pdf3
+2025-10-17 17:52:11,315 - pdf_processor - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:11,315 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:11,412 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:52:11,418 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:52:11,418 - pdf_processor - INFO - Created 27 documents for pdf3
+2025-10-17 17:52:11,418 - pdf_processor - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:52:11,424 - database - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:52:11,426 - database - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:52:11,938 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:12,411 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:13,089 - database - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:52:13,089 - main - INFO - Successfully created collection for pdf3
+2025-10-17 17:52:13,089 - main - INFO - PDF loading completed. Created 3 collections
+2025-10-17 17:52:13,096 - main - INFO - Knowledge base built successfully with 3 collections
+2025-10-17 17:52:13,545 - database - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:52:13,547 - main - INFO - Successfully created collection for pdf3
+2025-10-17 17:52:13,547 - main - INFO - PDF loading completed. Created 3 collections
+2025-10-17 17:52:20,086 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:52:20,086 - database - INFO - ChromaManager initialized
+2025-10-17 17:52:22,082 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:52:22,091 - file_utils - INFO - FileManager initialized
+2025-10-17 17:52:22,091 - main - INFO - Application components initialized
+2025-10-17 17:52:22,091 - main - INFO - Received 1 uploaded files
+2025-10-17 17:52:22,091 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:22,104 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:22,106 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:22,115 - main - INFO - User submitted query: summarize this pdf 
+2025-10-17 17:52:22,115 - main - INFO - Processing query: summarize this pdf 
+2025-10-17 17:52:22,118 - query_processor - INFO - Processing query: summarize this pdf 
+2025-10-17 17:52:22,118 - query_processor - INFO - Retrieving context for query: summarize this pdf ...
+2025-10-17 17:52:22,118 - query_processor - INFO - PDFs mentioned in query: []
+2025-10-17 17:52:22,118 - query_processor - INFO - No specific PDFs mentioned, searching all: ['pdf1', 'pdf2', 'pdf3']
+2025-10-17 17:52:22,118 - query_processor - INFO - Retrieving context from pdf1
+2025-10-17 17:52:25,141 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:25,143 - query_processor - INFO - Retrieved 3 documents from pdf1
+2025-10-17 17:52:25,143 - query_processor - INFO - Retrieving context from pdf2
+2025-10-17 17:52:25,775 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:25,791 - query_processor - INFO - Retrieved 3 documents from pdf2
+2025-10-17 17:52:25,791 - query_processor - INFO - Retrieving context from pdf3
+2025-10-17 17:52:26,574 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:26,574 - query_processor - INFO - Retrieved 3 documents from pdf3
+2025-10-17 17:52:26,574 - query_processor - INFO - Total context length: 8002 characters
+2025-10-17 17:52:26,574 - query_processor - INFO - Sending query to LLM
+2025-10-17 17:52:32,655 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:52:32,655 - query_processor - INFO - Successfully received response from LLM
+2025-10-17 17:52:41,369 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:52:41,369 - database - INFO - ChromaManager initialized
+2025-10-17 17:52:43,436 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:52:43,436 - file_utils - INFO - FileManager initialized
+2025-10-17 17:52:43,436 - main - INFO - Application components initialized
+2025-10-17 17:52:56,872 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:52:56,876 - database - INFO - ChromaManager initialized
+2025-10-17 17:52:58,750 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:52:58,750 - file_utils - INFO - FileManager initialized
+2025-10-17 17:52:58,750 - main - INFO - Application components initialized
+2025-10-17 17:52:58,750 - main - INFO - Building knowledge base triggered by user
+2025-10-17 17:52:58,750 - main - INFO - Starting PDF loading process
+2025-10-17 17:52:58,759 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 17:52:58,761 - file_utils - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:52:58,761 - main - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:52:58,762 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 17:52:58,762 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:58,765 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:59,598 - pdf_processor - INFO - Successfully extracted text from 4 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:52:59,598 - pdf_processor - INFO - Text split into 2 chunks
+2025-10-17 17:52:59,598 - pdf_processor - INFO - Created 2 documents for pdf1
+2025-10-17 17:52:59,598 - pdf_processor - INFO - Successfully processed pdf1 into 2 documents
+2025-10-17 17:52:59,598 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:52:59,598 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 2 documents
+2025-10-17 17:53:03,450 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:04,417 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:53:04,417 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:53:04,417 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:53:05,318 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:05,363 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:53:05,373 - main - INFO - Successfully created collection for pdf1
+2025-10-17 17:53:05,373 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 17:53:05,373 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:05,378 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:05,462 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:05,469 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:53:05,472 - pdf_processor - INFO - Created 27 documents for pdf2
+2025-10-17 17:53:05,472 - pdf_processor - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:53:05,472 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:53:05,477 - database - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:53:07,945 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:09,758 - database - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:53:09,780 - main - INFO - Successfully created collection for pdf2
+2025-10-17 17:53:09,780 - main - INFO - Processing pdf3.pdf as pdf3
+2025-10-17 17:53:09,782 - pdf_processor - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:09,782 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:09,883 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:09,883 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:53:09,883 - pdf_processor - INFO - Created 27 documents for pdf3
+2025-10-17 17:53:09,883 - pdf_processor - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:53:09,892 - database - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:53:09,892 - database - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:53:11,255 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:12,448 - database - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:53:12,448 - main - INFO - Successfully created collection for pdf3
+2025-10-17 17:53:12,448 - main - INFO - PDF loading completed. Created 3 collections
+2025-10-17 17:53:12,448 - main - INFO - Knowledge base built successfully with 3 collections
+2025-10-17 17:53:14,622 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:53:14,624 - database - INFO - ChromaManager initialized
+2025-10-17 17:53:16,854 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:16,854 - file_utils - INFO - FileManager initialized
+2025-10-17 17:53:16,854 - main - INFO - Application components initialized
+2025-10-17 17:53:16,859 - main - INFO - Received 1 uploaded files
+2025-10-17 17:53:16,863 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:16,870 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:16,874 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:19,986 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:53:19,991 - database - INFO - ChromaManager initialized
+2025-10-17 17:53:22,072 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:22,072 - file_utils - INFO - FileManager initialized
+2025-10-17 17:53:22,072 - main - INFO - Application components initialized
+2025-10-17 17:53:22,078 - main - INFO - Received 1 uploaded files
+2025-10-17 17:53:22,078 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:22,093 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:22,095 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:22,098 - main - INFO - Building knowledge base triggered by user
+2025-10-17 17:53:22,098 - main - INFO - Starting PDF loading process
+2025-10-17 17:53:22,102 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 17:53:22,103 - file_utils - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:53:22,105 - main - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:53:22,106 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 17:53:22,106 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:22,110 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:22,420 - pdf_processor - INFO - Successfully extracted text from 26 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:22,424 - pdf_processor - INFO - Text split into 79 chunks
+2025-10-17 17:53:22,424 - pdf_processor - INFO - Created 79 documents for pdf1
+2025-10-17 17:53:22,424 - pdf_processor - INFO - Successfully processed pdf1 into 79 documents
+2025-10-17 17:53:22,429 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:53:22,431 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 79 documents
+2025-10-17 17:53:23,293 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:53:23,296 - database - INFO - ChromaManager initialized
+2025-10-17 17:53:25,521 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:25,521 - file_utils - INFO - FileManager initialized
+2025-10-17 17:53:25,521 - main - INFO - Application components initialized
+2025-10-17 17:53:25,521 - main - INFO - Received 1 uploaded files
+2025-10-17 17:53:25,521 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:25,533 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:25,537 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:25,540 - main - INFO - Building knowledge base triggered by user
+2025-10-17 17:53:25,540 - main - INFO - Starting PDF loading process
+2025-10-17 17:53:25,542 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 17:53:25,544 - file_utils - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:53:25,544 - main - INFO - Found 3 PDF files: ['pdf1.pdf', 'pdf2.pdf', 'pdf3.pdf']
+2025-10-17 17:53:25,544 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 17:53:25,544 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:25,544 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:25,854 - pdf_processor - INFO - Successfully extracted text from 26 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:25,859 - pdf_processor - INFO - Text split into 79 chunks
+2025-10-17 17:53:25,859 - pdf_processor - INFO - Created 79 documents for pdf1
+2025-10-17 17:53:25,867 - pdf_processor - INFO - Successfully processed pdf1 into 79 documents
+2025-10-17 17:53:25,867 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 17:53:25,871 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 79 documents
+2025-10-17 17:53:28,840 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:33,811 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:33,886 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:53:33,886 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:53:33,886 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:53:34,463 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:53:34,476 - database - INFO - ChromaManager initialized
+2025-10-17 17:53:35,609 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:35,609 - file_utils - INFO - FileManager initialized
+2025-10-17 17:53:35,609 - main - INFO - Application components initialized
+2025-10-17 17:53:35,617 - main - INFO - Received 1 uploaded files
+2025-10-17 17:53:35,621 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:35,625 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:35,627 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:36,627 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:38,724 - pdf_processor - INFO - PDFProcessor initialized
+2025-10-17 17:53:38,724 - database - INFO - ChromaManager initialized
+2025-10-17 17:53:39,441 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 17:53:39,743 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:53:39,743 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 17:53:39,749 - main - INFO - Successfully created collection for pdf1
+2025-10-17 17:53:39,749 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 17:53:39,755 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:39,755 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 17:53:39,755 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:39,855 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:39,861 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:53:39,861 - pdf_processor - INFO - Created 27 documents for pdf2
+2025-10-17 17:53:39,865 - pdf_processor - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:53:39,868 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:53:39,871 - database - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:53:41,068 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 17:53:41,070 - file_utils - INFO - FileManager initialized
+2025-10-17 17:53:41,070 - main - INFO - Application components initialized
+2025-10-17 17:53:41,076 - main - INFO - Received 1 uploaded files
+2025-10-17 17:53:41,079 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:41,083 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:41,087 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 17:53:41,092 - main - INFO - User submitted query: summarize this 
+2025-10-17 17:53:41,092 - main - INFO - Processing query: summarize this 
+2025-10-17 17:53:41,096 - query_processor - INFO - Processing query: summarize this 
+2025-10-17 17:53:41,096 - query_processor - INFO - Retrieving context for query: summarize this ...
+2025-10-17 17:53:41,098 - query_processor - INFO - PDFs mentioned in query: []
+2025-10-17 17:53:41,098 - query_processor - INFO - No specific PDFs mentioned, searching all: ['pdf1', 'pdf2', 'pdf3']
+2025-10-17 17:53:41,098 - query_processor - INFO - Retrieving context from pdf1
+2025-10-17 17:53:41,731 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:42,482 - database - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:53:42,482 - main - INFO - Successfully created collection for pdf2
+2025-10-17 17:53:42,486 - main - INFO - Processing pdf3.pdf as pdf3
+2025-10-17 17:53:42,486 - pdf_processor - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:42,489 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:42,591 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:42,592 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:53:42,597 - pdf_processor - INFO - Created 27 documents for pdf3
+2025-10-17 17:53:42,599 - pdf_processor - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:53:42,601 - database - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:53:42,602 - database - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:53:43,094 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:43,998 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:45,876 - database - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:53:45,876 - main - INFO - Successfully created collection for pdf3
+2025-10-17 17:53:45,880 - main - INFO - PDF loading completed. Created 3 collections
+2025-10-17 17:53:46,679 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:46,687 - query_processor - INFO - Retrieved 3 documents from pdf1
+2025-10-17 17:53:46,687 - query_processor - INFO - Retrieving context from pdf2
+2025-10-17 17:53:47,963 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:47,965 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 17:53:47,974 - main - INFO - Successfully created collection for pdf1
+2025-10-17 17:53:47,976 - query_processor - INFO - Retrieved 3 documents from pdf2
+2025-10-17 17:53:47,976 - main - INFO - Processing pdf2.pdf as pdf2
+2025-10-17 17:53:47,976 - query_processor - INFO - Retrieving context from pdf3
+2025-10-17 17:53:47,976 - pdf_processor - INFO - Processing PDF pdf2 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:47,984 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:48,087 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf2.pdf
+2025-10-17 17:53:48,087 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:53:48,087 - pdf_processor - INFO - Created 27 documents for pdf2
+2025-10-17 17:53:48,094 - pdf_processor - INFO - Successfully processed pdf2 into 27 documents
+2025-10-17 17:53:48,097 - database - INFO - Creating Chroma collection for pdf2
+2025-10-17 17:53:48,099 - database - INFO - Creating Chroma database for pdf2 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf2 with 27 documents
+2025-10-17 17:53:48,566 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:48,581 - query_processor - INFO - Retrieved 3 documents from pdf3
+2025-10-17 17:53:48,581 - query_processor - INFO - Total context length: 8617 characters
+2025-10-17 17:53:48,581 - query_processor - INFO - Sending query to LLM
+2025-10-17 17:53:49,445 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:50,853 - database - INFO - Successfully created and persisted collection for pdf2
+2025-10-17 17:53:50,864 - main - INFO - Successfully created collection for pdf2
+2025-10-17 17:53:50,865 - main - INFO - Processing pdf3.pdf as pdf3
+2025-10-17 17:53:50,865 - pdf_processor - INFO - Processing PDF pdf3 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:50,866 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:50,964 - pdf_processor - INFO - Successfully extracted text from 7 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf3.pdf
+2025-10-17 17:53:50,966 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 17:53:50,966 - pdf_processor - INFO - Created 27 documents for pdf3
+2025-10-17 17:53:50,966 - pdf_processor - INFO - Successfully processed pdf3 into 27 documents
+2025-10-17 17:53:50,966 - database - INFO - Creating Chroma collection for pdf3
+2025-10-17 17:53:50,966 - database - INFO - Creating Chroma database for pdf3 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf3 with 27 documents
+2025-10-17 17:53:52,005 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:52,768 - database - INFO - Successfully created and persisted collection for pdf3
+2025-10-17 17:53:52,770 - main - INFO - Successfully created collection for pdf3
+2025-10-17 17:53:52,770 - main - INFO - PDF loading completed. Created 3 collections
+2025-10-17 17:53:58,526 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 17:53:58,526 - query_processor - INFO - Successfully received response from LLM
+2025-10-17 22:06:47,718 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:06:47,873 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:07:26,839 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:07:26,902 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:07:26,902 - pdf_processor - INFO - Extracting text from PDF with OCR fallback: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:26,902 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:27,105 - pdf_processor - INFO - Successfully extracted text from 26 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:27,116 - pdf_processor - INFO - Standard text extraction successful
+2025-10-17 22:07:52,230 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:07:52,271 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:07:52,273 - pdf_processor - INFO - Processing PDF test_pdf_ocr from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:52,273 - pdf_processor - INFO - Extracting text from PDF with OCR fallback: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:52,275 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:52,364 - pdf_processor - INFO - Successfully extracted text from 26 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:07:52,364 - pdf_processor - INFO - Standard text extraction successful
+2025-10-17 22:07:52,381 - pdf_processor - INFO - Text split into 79 chunks
+2025-10-17 22:07:52,381 - pdf_processor - INFO - Created 79 documents for test_pdf_ocr
+2025-10-17 22:07:52,385 - pdf_processor - INFO - Successfully processed test_pdf_ocr into 79 documents
+2025-10-17 22:08:36,471 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:08:36,535 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:08:36,540 - pdf_processor - INFO - Starting text extraction from PDF: data\pdf1.pdf
+2025-10-17 22:08:36,734 - pdf_processor - INFO - Successfully extracted text from 26 pages in data\pdf1.pdf
+2025-10-17 22:08:36,751 - pdf_processor - INFO - Extracting text from PDF with OCR fallback: data\pdf1.pdf
+2025-10-17 22:08:36,751 - pdf_processor - INFO - Starting text extraction from PDF: data\pdf1.pdf
+2025-10-17 22:08:36,923 - pdf_processor - INFO - Successfully extracted text from 26 pages in data\pdf1.pdf
+2025-10-17 22:08:36,933 - pdf_processor - INFO - Standard text extraction successful
+2025-10-17 22:08:36,933 - pdf_processor - INFO - Processing PDF test_pdf1.pdf from data\pdf1.pdf
+2025-10-17 22:08:36,933 - pdf_processor - INFO - Extracting text from PDF with OCR fallback: data\pdf1.pdf
+2025-10-17 22:08:36,933 - pdf_processor - INFO - Starting text extraction from PDF: data\pdf1.pdf
+2025-10-17 22:08:37,075 - pdf_processor - INFO - Successfully extracted text from 26 pages in data\pdf1.pdf
+2025-10-17 22:08:37,081 - pdf_processor - INFO - Standard text extraction successful
+2025-10-17 22:08:37,086 - pdf_processor - INFO - Text split into 79 chunks
+2025-10-17 22:08:37,089 - pdf_processor - INFO - Created 79 documents for test_pdf1.pdf
+2025-10-17 22:08:37,090 - pdf_processor - INFO - Successfully processed test_pdf1.pdf into 79 documents
+2025-10-17 22:08:37,090 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:08:37,129 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:08:37,129 - pdf_processor - INFO - Starting text extraction from PDF: data\pdf2.pdf
+2025-10-17 22:08:37,172 - pdf_processor - INFO - Successfully extracted text from 7 pages in data\pdf2.pdf
+2025-10-17 22:08:37,178 - pdf_processor - INFO - Extracting text from PDF with OCR fallback: data\pdf2.pdf
+2025-10-17 22:08:37,180 - pdf_processor - INFO - Starting text extraction from PDF: data\pdf2.pdf
+2025-10-17 22:08:37,218 - pdf_processor - INFO - Successfully extracted text from 7 pages in data\pdf2.pdf
+2025-10-17 22:08:37,218 - pdf_processor - INFO - Standard text extraction successful
+2025-10-17 22:08:37,218 - pdf_processor - INFO - Processing PDF test_pdf2.pdf from data\pdf2.pdf
+2025-10-17 22:08:37,218 - pdf_processor - INFO - Extracting text from PDF with OCR fallback: data\pdf2.pdf
+2025-10-17 22:08:37,218 - pdf_processor - INFO - Starting text extraction from PDF: data\pdf2.pdf
+2025-10-17 22:08:37,273 - pdf_processor - INFO - Successfully extracted text from 7 pages in data\pdf2.pdf
+2025-10-17 22:08:37,273 - pdf_processor - INFO - Standard text extraction successful
+2025-10-17 22:08:37,273 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 22:08:37,273 - pdf_processor - INFO - Created 27 documents for test_pdf2.pdf
+2025-10-17 22:08:37,273 - pdf_processor - INFO - Successfully processed test_pdf2.pdf into 27 documents
+2025-10-17 22:08:37,281 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:08:37,318 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:08:37,318 - pdf_processor - INFO - Starting text extraction from PDF: data\pdf3.pdf
+2025-10-17 22:08:37,349 - pdf_processor - INFO - Successfully extracted text from 7 pages in data\pdf3.pdf
+2025-10-17 22:08:37,349 - pdf_processor - INFO - Extracting text from PDF with OCR fallback: data\pdf3.pdf
+2025-10-17 22:08:37,349 - pdf_processor - INFO - Starting text extraction from PDF: data\pdf3.pdf
+2025-10-17 22:08:37,388 - pdf_processor - INFO - Successfully extracted text from 7 pages in data\pdf3.pdf
+2025-10-17 22:08:37,391 - pdf_processor - INFO - Standard text extraction successful
+2025-10-17 22:08:37,391 - pdf_processor - INFO - Processing PDF test_pdf3.pdf from data\pdf3.pdf
+2025-10-17 22:08:37,392 - pdf_processor - INFO - Extracting text from PDF with OCR fallback: data\pdf3.pdf
+2025-10-17 22:08:37,393 - pdf_processor - INFO - Starting text extraction from PDF: data\pdf3.pdf
+2025-10-17 22:08:37,422 - pdf_processor - INFO - Successfully extracted text from 7 pages in data\pdf3.pdf
+2025-10-17 22:08:37,422 - pdf_processor - INFO - Standard text extraction successful
+2025-10-17 22:08:37,431 - pdf_processor - INFO - Text split into 27 chunks
+2025-10-17 22:08:37,431 - pdf_processor - INFO - Created 27 documents for test_pdf3.pdf
+2025-10-17 22:08:37,431 - pdf_processor - INFO - Successfully processed test_pdf3.pdf into 27 documents
+2025-10-17 22:10:19,386 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:10:19,436 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:10:19,436 - embeddings - INFO - Initializing Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 22:10:19,436 - embeddings - INFO - Using deployment: text-embedding-ada-002
+2025-10-17 22:10:19,436 - embeddings - INFO - Using endpoint: https://rishram.openai.azure.com/
+2025-10-17 22:10:21,083 - embeddings - INFO - Successfully initialized Azure OpenAI embedding model: text-embedding-ada-002
+2025-10-17 22:10:21,083 - database - INFO - ChromaManager initialized
+2025-10-17 22:10:21,868 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:10:21,868 - file_utils - INFO - FileManager initialized
+2025-10-17 22:10:21,868 - main - INFO - Application components initialized
+2025-10-17 22:10:47,454 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:10:47,525 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:10:47,525 - database - INFO - ChromaManager initialized
+2025-10-17 22:10:49,576 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:10:49,640 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:10:49,640 - database - INFO - ChromaManager initialized
+2025-10-17 22:10:50,043 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:10:50,053 - file_utils - INFO - FileManager initialized
+2025-10-17 22:10:50,053 - main - INFO - Application components initialized
+2025-10-17 22:10:51,857 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:10:51,860 - file_utils - INFO - FileManager initialized
+2025-10-17 22:10:51,860 - main - INFO - Application components initialized
+2025-10-17 22:10:51,870 - main - INFO - Received 1 uploaded files
+2025-10-17 22:10:51,875 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:51,889 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:51,891 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:51,896 - main - INFO - Building knowledge base triggered by user
+2025-10-17 22:10:51,896 - main - INFO - Starting PDF loading process
+2025-10-17 22:10:51,898 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 22:10:51,912 - file_utils - INFO - Found 1 PDF files: ['pdf1.pdf']
+2025-10-17 22:10:51,912 - main - INFO - Found 1 PDF files: ['pdf1.pdf']
+2025-10-17 22:10:51,912 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 22:10:51,912 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:51,912 - pdf_processor - INFO - Extracting text from PDF with OCR fallback: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:51,912 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:52,087 - pdf_processor - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:52,087 - pdf_processor - INFO - Standard text extraction insufficient, falling back to OCR
+2025-10-17 22:10:52,096 - pdf_processor - INFO - Starting OCR text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:10:52,096 - pdf_processor - INFO - Converting PDF pages to images...
+2025-10-17 22:11:11,571 - pdf_processor - INFO - Successfully extracted text using OCR from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:11,647 - pdf_processor - INFO - OCR text extraction successful
+2025-10-17 22:11:11,665 - pdf_processor - INFO - Text split into 1 chunks
+2025-10-17 22:11:11,666 - pdf_processor - INFO - Created 1 documents for pdf1
+2025-10-17 22:11:11,666 - pdf_processor - INFO - Successfully processed pdf1 into 1 documents
+2025-10-17 22:11:11,666 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 22:11:11,675 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 1 documents
+2025-10-17 22:11:13,675 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 22:11:14,397 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:11:14,498 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:11:14,546 - database - INFO - ChromaManager initialized
+2025-10-17 22:11:17,073 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:11:17,073 - file_utils - INFO - FileManager initialized
+2025-10-17 22:11:17,073 - main - INFO - Application components initialized
+2025-10-17 22:11:17,073 - main - INFO - Received 1 uploaded files
+2025-10-17 22:11:17,073 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,089 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,089 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,094 - main - INFO - Building knowledge base triggered by user
+2025-10-17 22:11:17,096 - main - INFO - Starting PDF loading process
+2025-10-17 22:11:17,096 - file_utils - INFO - Scanning for PDF files in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data
+2025-10-17 22:11:17,099 - file_utils - INFO - Found 1 PDF files: ['pdf1.pdf']
+2025-10-17 22:11:17,122 - main - INFO - Found 1 PDF files: ['pdf1.pdf']
+2025-10-17 22:11:17,128 - main - INFO - Processing pdf1.pdf as pdf1
+2025-10-17 22:11:17,129 - pdf_processor - INFO - Processing PDF pdf1 from C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,129 - pdf_processor - INFO - Extracting text from PDF with OCR fallback: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,130 - pdf_processor - INFO - Starting text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,178 - pdf_processor - INFO - Successfully extracted text from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,178 - pdf_processor - INFO - Standard text extraction insufficient, falling back to OCR
+2025-10-17 22:11:17,178 - pdf_processor - INFO - Starting OCR text extraction from PDF: C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:17,178 - pdf_processor - INFO - Converting PDF pages to images...
+2025-10-17 22:11:17,542 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 22:11:17,562 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 22:11:17,562 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 22:11:17,562 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 22:11:17,567 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-17 22:11:18,035 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 22:11:19,991 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 22:11:19,997 - main - INFO - Successfully created collection for pdf1
+2025-10-17 22:11:19,999 - main - INFO - PDF loading completed. Created 1 collections
+2025-10-17 22:11:25,291 - pdf_processor - INFO - Successfully extracted text using OCR from 1 pages in C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:25,303 - pdf_processor - INFO - OCR text extraction successful
+2025-10-17 22:11:25,303 - pdf_processor - INFO - Text split into 1 chunks
+2025-10-17 22:11:25,305 - pdf_processor - INFO - Created 1 documents for pdf1
+2025-10-17 22:11:25,305 - pdf_processor - INFO - Successfully processed pdf1 into 1 documents
+2025-10-17 22:11:25,305 - database - INFO - Creating Chroma collection for pdf1
+2025-10-17 22:11:25,305 - database - INFO - Creating Chroma database for pdf1 at C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\chroma_db\pdf1 with 1 documents
+2025-10-17 22:11:28,130 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 22:11:28,130 - database - ERROR - Error creating collection for pdf1: Collection expecting embedding with dimension of 384, got 1536
+2025-10-17 22:11:28,130 - database - WARNING - Dimension mismatch detected for pdf1. Clearing old database and retrying...
+2025-10-17 22:11:28,130 - database - INFO - Retrying with new collection name: pdf1_v2
+2025-10-17 22:11:28,574 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 22:11:28,685 - database - INFO - Successfully created collection with new name: pdf1_v2
+2025-10-17 22:11:28,685 - main - INFO - Successfully created collection for pdf1
+2025-10-17 22:11:28,689 - main - INFO - PDF loading completed. Created 1 collections
+2025-10-17 22:11:28,689 - main - INFO - Knowledge base built successfully with 1 collections
+2025-10-17 22:11:48,588 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:11:48,647 - pdf_processor - INFO - PDFProcessor initialized with OCR support
+2025-10-17 22:11:48,658 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:11:48,658 - database - INFO - ChromaManager initialized
+2025-10-17 22:11:48,703 - pdf_processor - INFO - Tesseract OCR engine detected and ready
+2025-10-17 22:11:48,703 - database - INFO - ChromaManager initialized
+2025-10-17 22:11:51,781 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:11:51,781 - file_utils - INFO - FileManager initialized
+2025-10-17 22:11:51,782 - main - INFO - Application components initialized
+2025-10-17 22:11:52,054 - query_processor - INFO - QueryProcessor initialized with Azure OpenAI deployment: gpt-4o-mini
+2025-10-17 22:11:52,059 - file_utils - INFO - FileManager initialized
+2025-10-17 22:11:52,059 - main - INFO - Application components initialized
+2025-10-17 22:11:52,066 - main - INFO - Received 1 uploaded files
+2025-10-17 22:11:52,069 - file_utils - INFO - Saving uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:52,072 - file_utils - INFO - Successfully saved uploaded file to C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:52,079 - main - INFO - Saved uploaded file as C:\Users\kushr\OneDrive\Desktop\Multi_pdf_rag\data\pdf1.pdf
+2025-10-17 22:11:52,087 - main - INFO - User submitted query: what is the duration  of internship 
+2025-10-17 22:11:52,092 - main - INFO - Processing query: what is the duration  of internship 
+2025-10-17 22:11:52,094 - query_processor - INFO - Processing query: what is the duration  of internship 
+2025-10-17 22:11:52,096 - query_processor - INFO - Retrieving context for query: what is the duration  of internship ...
+2025-10-17 22:11:52,096 - query_processor - INFO - PDFs mentioned in query: []
+2025-10-17 22:11:52,096 - query_processor - INFO - No specific PDFs mentioned, searching all: ['pdf1']
+2025-10-17 22:11:52,098 - query_processor - INFO - Retrieving context from pdf1
+2025-10-17 22:11:53,948 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/text-embedding-ada-002/embeddings?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 22:11:54,102 - query_processor - INFO - Retrieved 3 documents from pdf1
+2025-10-17 22:11:54,102 - query_processor - INFO - Total context length: 1787 characters
+2025-10-17 22:11:54,102 - query_processor - INFO - Sending query to LLM
+2025-10-17 22:11:57,019 - httpx - INFO - HTTP Request: POST https://rishram.openai.azure.com/openai/deployments/gpt-4o-mini/chat/completions?api-version=2023-05-15 "HTTP/1.1 200 OK"
+2025-10-17 22:11:57,038 - query_processor - INFO - Successfully received response from LLM
